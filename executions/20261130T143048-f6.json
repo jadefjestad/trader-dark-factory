@@ -1,0 +1,16 @@
+{
+  "started_at": "2026-11-30T14:30:47+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "NO ORDERS: DataError: no bar in the last 3 for ['AAPL', 'ADBE', 'AVGO', 'BAC', 'COST', 'CSCO', 'CVX', 'GOOGL', 'HD', 'JNJ', 'JPM', 'KO', 'MA', 'META', 'MRK', 'PEP', 'PG', 'UNH', 'V', 'WMT', 'XOM']",
+  "orders": [],
+  "submitted": [],
+  "drawdown": 0.0363,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  }
+}

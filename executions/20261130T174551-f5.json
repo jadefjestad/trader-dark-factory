@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-11-30T17:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "symbol": "AAPL",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202611301230-META-sell",
+      "id": "6eb0313d-fa89-4f51-8d48-2f9a0efb3a10",
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202611301230-AAPL-buy",
+      "id": "55250c7e-1245-4965-a823-d6be3ee17155",
+      "symbol": "AAPL",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0476,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-11-30 12:30:00-05:00",
+  "hold_day": false,
+  "equity": 95822.49,
+  "targets": {
+    "AAPL": 0.1,
+    "JPM": 0.1,
+    "JNJ": 0.1,
+    "COST": 0.1,
+    "WMT": 0.1
+  },
+  "prices": {
+    "AAPL": 353.99,
+    "META": 630.16,
+    "JPM": 324.46,
+    "JNJ": 271.55,
+    "COST": 1081.525,
+    "WMT": 129.29
+  }
+}

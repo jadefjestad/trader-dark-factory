@@ -1,0 +1,72 @@
+{
+  "started_at": "2026-11-30T15:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 41,
+      "side": "sell"
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 96,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202611301030-ADBE-sell",
+      "id": "c80151cb-e55b-40dc-a52a-50cfcbd5d5a3",
+      "symbol": "ADBE",
+      "qty": 41,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202611301030-AVGO-sell",
+      "id": "c2499b22-0d0f-4db3-bc46-c468012f490d",
+      "symbol": "AVGO",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202611301030-CSCO-buy",
+      "id": "1229fe67-429e-4300-b140-79dfefb36fcd",
+      "symbol": "CSCO",
+      "qty": 96,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0497,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-11-30 10:30:00-05:00",
+  "hold_day": false,
+  "equity": 95618.82,
+  "targets": {
+    "META": 0.1,
+    "AVGO": 0.1,
+    "JPM": 0.1,
+    "WMT": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "META": 629.34,
+    "AVGO": 323.53,
+    "JPM": 323.555,
+    "WMT": 129.07,
+    "ADBE": 228.99,
+    "CSCO": 97.34
+  }
+}

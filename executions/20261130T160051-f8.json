@@ -1,0 +1,43 @@
+{
+  "started_at": "2026-11-30T16:00:50+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "NVDA",
+      "qty": 62,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202611301045-NVDA-buy",
+      "id": "bd2cd671-05df-41d2-a7cc-944d76adfbd5",
+      "symbol": "NVDA",
+      "qty": 62,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0431,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-11-30 10:45:00-05:00",
+  "hold_day": false,
+  "equity": 95797.84,
+  "targets": {
+    "NVDA": 0.1,
+    "GOOGL": 0.1,
+    "MRK": 0.1
+  },
+  "prices": {
+    "NVDA": 149.35,
+    "GOOGL": 288.74,
+    "MRK": 142.93
+  }
+}

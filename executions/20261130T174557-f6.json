@@ -1,0 +1,135 @@
+{
+  "started_at": "2026-11-30T17:45:51+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 8 orders",
+  "orders": [
+    {
+      "symbol": "BAC",
+      "qty": 195,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 29,
+      "side": "sell"
+    },
+    {
+      "symbol": "META",
+      "qty": 15,
+      "side": "sell"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 73,
+      "side": "sell"
+    },
+    {
+      "symbol": "ADBE",
+      "qty": 41,
+      "side": "buy"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "KO",
+      "qty": 99,
+      "side": "buy"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202611301230-BAC-sell",
+      "id": "62daefaa-f1b5-499c-a8cf-4fa8982255fe",
+      "symbol": "BAC",
+      "qty": 195,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202611301230-JPM-sell",
+      "id": "935a45ed-1a65-4fed-9a5a-f28589ae41f6",
+      "symbol": "JPM",
+      "qty": 29,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202611301230-META-sell",
+      "id": "cc2ac0d7-c0bc-4198-9a7f-22dbaa4a173c",
+      "symbol": "META",
+      "qty": 15,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202611301230-WMT-sell",
+      "id": "328bc725-ecf5-4034-854e-2eaeb1c225b2",
+      "symbol": "WMT",
+      "qty": 73,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202611301230-ADBE-buy",
+      "id": "bcd9f725-74f9-4257-8f12-ce6a22ebde63",
+      "symbol": "ADBE",
+      "qty": 41,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202611301230-JNJ-buy",
+      "id": "44568c94-1af5-4927-9807-5aa4bf611688",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202611301230-KO-buy",
+      "id": "30af80fd-3648-4900-a32c-83dd26460675",
+      "symbol": "KO",
+      "qty": 99,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202611301230-MSFT-buy",
+      "id": "695b1fac-16df-48bc-8567-18bac693b50b",
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0357,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-11-30 12:30:00-05:00",
+  "hold_day": false,
+  "equity": 97244.85,
+  "targets": {
+    "AAPL": 0.1,
+    "MSFT": 0.1,
+    "JNJ": 0.1,
+    "KO": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "AAPL": 353.98,
+    "MSFT": 490.56,
+    "META": 630.22,
+    "JPM": 324.46,
+    "JNJ": 271.55,
+    "KO": 96.065,
+    "WMT": 129.28,
+    "BAC": 48.895,
+    "ADBE": 228.57
+  }
+}
