@@ -1,0 +1,89 @@
+{
+  "started_at": "2026-12-01T14:45:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 95,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 32,
+      "side": "sell"
+    },
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 62,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612010930-AVGO-sell",
+      "id": "c811a826-eabd-4b4f-b060-c8b71e8316be",
+      "symbol": "AVGO",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612010930-CSCO-sell",
+      "id": "a70a17b4-4c09-4a44-9ee3-d078aec3495e",
+      "symbol": "CSCO",
+      "qty": 95,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612010930-GOOGL-sell",
+      "id": "38773e7e-63b1-4d72-a174-08a303060828",
+      "symbol": "GOOGL",
+      "qty": 32,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612010930-META-sell",
+      "id": "710b7021-2735-4b76-a285-ed070b464400",
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612010930-NVDA-sell",
+      "id": "cda317d6-85aa-485a-b3bd-0a90db170ad6",
+      "symbol": "NVDA",
+      "qty": 62,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0329,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 09:30:00-05:00",
+  "hold_day": false,
+  "equity": 96813.64,
+  "targets": {},
+  "prices": {
+    "NVDA": 157.53,
+    "GOOGL": 296.13,
+    "META": 638.32,
+    "AVGO": 333.54,
+    "CSCO": 99.185
+  }
+}

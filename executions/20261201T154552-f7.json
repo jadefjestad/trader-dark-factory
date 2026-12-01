@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-12-01T15:45:50+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "MA",
+      "qty": 14,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612011030-MA-buy",
+      "id": "d2e087e4-1260-4e7e-912e-383824843ce6",
+      "symbol": "MA",
+      "qty": 14,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.047,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 10:30:00-05:00",
+  "hold_day": false,
+  "equity": 95562.67,
+  "targets": {
+    "MA": 0.1
+  },
+  "prices": {
+    "MA": 662.76
+  }
+}

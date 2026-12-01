@@ -1,0 +1,81 @@
+{
+  "started_at": "2026-12-01T15:15:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 4 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 42,
+      "side": "buy"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 34,
+      "side": "buy"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 59,
+      "side": "buy"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 73,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612011000-ADBE-buy",
+      "id": "8f652e1e-9bc7-4ea6-9fe0-44638a924a9c",
+      "symbol": "ADBE",
+      "qty": 42,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612011000-JNJ-buy",
+      "id": "83d21dc3-d526-48f9-bbc9-8e30a941be62",
+      "symbol": "JNJ",
+      "qty": 34,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612011000-NVDA-buy",
+      "id": "514a22f3-b291-4eb1-8214-c496fee7a98d",
+      "symbol": "NVDA",
+      "qty": 59,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612011000-WMT-buy",
+      "id": "6a4de262-c844-4831-94c4-ea1f8e0cb78d",
+      "symbol": "WMT",
+      "qty": 73,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0502,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 10:00:00-05:00",
+  "hold_day": false,
+  "equity": 95563.85,
+  "targets": {
+    "NVDA": 0.1,
+    "JNJ": 0.1,
+    "WMT": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "NVDA": 156.79,
+    "JNJ": 268.85,
+    "WMT": 127.615,
+    "ADBE": 221.645
+  }
+}

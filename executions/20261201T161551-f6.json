@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-01T16:15:49+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "KO",
+      "qty": 100,
+      "side": "buy"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "buy"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 74,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612011100-JNJ-buy",
+      "id": "29362df5-27dd-408c-bd34-4464d47c3ed7",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011100-KO-buy",
+      "id": "e86b49be-fabc-4abf-bbc7-1491bcc6f8ee",
+      "symbol": "KO",
+      "qty": 100,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011100-LLY-buy",
+      "id": "2ab44c43-f59a-4772-9122-695f56f1c3ae",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011100-UNH-buy",
+      "id": "7dae80c2-41f5-459c-9d75-c18518f7850c",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011100-WMT-buy",
+      "id": "c4e760c5-a3da-4312-a0e1-7d5ef153cb43",
+      "symbol": "WMT",
+      "qty": 74,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0419,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 11:00:00-05:00",
+  "hold_day": false,
+  "equity": 96627.19,
+  "targets": {
+    "UNH": 0.1,
+    "LLY": 0.1,
+    "JNJ": 0.1,
+    "KO": 0.1,
+    "WMT": 0.1
+  },
+  "prices": {
+    "UNH": 348.64,
+    "LLY": 1404.54,
+    "JNJ": 269.81,
+    "KO": 94.565,
+    "WMT": 127.87
+  }
+}

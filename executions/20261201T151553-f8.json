@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-12-01T15:15:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612011000-META-buy",
+      "id": "18e873bc-380b-4785-8f6a-8ff3a1c43566",
+      "symbol": "META",
+      "qty": 14,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.033,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 10:00:00-05:00",
+  "hold_day": false,
+  "equity": 96810.25,
+  "targets": {
+    "META": 0.1
+  },
+  "prices": {
+    "META": 642.895
+  }
+}

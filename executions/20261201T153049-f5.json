@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-12-01T15:30:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "PEP",
+      "qty": 66,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612011015-PEP-buy",
+      "id": "99c1fad0-4fb7-4ed1-a85b-2238d4e998bc",
+      "symbol": "PEP",
+      "qty": 66,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0491,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 10:15:00-05:00",
+  "hold_day": false,
+  "equity": 95673.6,
+  "targets": {
+    "NVDA": 0.1,
+    "JNJ": 0.1,
+    "PEP": 0.1,
+    "WMT": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "NVDA": 157.27,
+    "JNJ": 270.24,
+    "PEP": 140.75,
+    "WMT": 127.46,
+    "ADBE": 222.545
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "started_at": "2026-12-01T14:45:49+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AAPL",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "symbol": "ADBE",
+      "qty": 41,
+      "side": "sell"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "symbol": "KO",
+      "qty": 99,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612010930-AAPL-sell",
+      "id": "6b44f081-9513-401f-8168-df296ea2c015",
+      "symbol": "AAPL",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612010930-ADBE-sell",
+      "id": "a1f86c6d-5532-4210-ab6c-747f18ca85ab",
+      "symbol": "ADBE",
+      "qty": 41,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612010930-JNJ-sell",
+      "id": "68f0b6b7-de18-431a-a776-773314ed37d9",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612010930-KO-sell",
+      "id": "16c9b846-e38c-4260-9c81-fdee2421f778",
+      "symbol": "KO",
+      "qty": 99,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612010930-MSFT-sell",
+      "id": "44c44c0a-071d-45cc-9420-731c42b96bd7",
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0417,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 09:30:00-05:00",
+  "hold_day": false,
+  "equity": 96647.44,
+  "targets": {},
+  "prices": {
+    "AAPL": 350.755,
+    "MSFT": 479.375,
+    "JNJ": 272.41,
+    "KO": 95.19,
+    "ADBE": 223.11
+  }
+}

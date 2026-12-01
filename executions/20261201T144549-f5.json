@@ -1,0 +1,76 @@
+{
+  "started_at": "2026-12-01T14:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 4 orders",
+  "orders": [
+    {
+      "symbol": "AAPL",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "symbol": "COST",
+      "qty": 8,
+      "side": "sell"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 34,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612010930-AAPL-sell",
+      "id": "a267d243-8de6-4f49-9131-30b85519a7bb",
+      "symbol": "AAPL",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612010930-COST-sell",
+      "id": "dce70f40-a2d7-46d2-aa4a-ce110feca5ab",
+      "symbol": "COST",
+      "qty": 8,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612010930-JNJ-sell",
+      "id": "afff419c-4650-4f1c-8f7a-e874a6f90188",
+      "symbol": "JNJ",
+      "qty": 34,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612010930-MSFT-sell",
+      "id": "b90f4fd3-7a64-4cd0-9c24-fa286376fc97",
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.05,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 09:30:00-05:00",
+  "hold_day": false,
+  "equity": 95584.52,
+  "targets": {},
+  "prices": {
+    "AAPL": 350.755,
+    "MSFT": 479.375,
+    "JNJ": 272.41,
+    "COST": 1076.43
+  }
+}

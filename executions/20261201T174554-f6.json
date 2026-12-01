@@ -1,0 +1,135 @@
+{
+  "started_at": "2026-12-01T17:45:49+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 8 orders",
+  "orders": [
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "symbol": "KO",
+      "qty": 100,
+      "side": "sell"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "sell"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 44,
+      "side": "buy"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "buy"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 60,
+      "side": "buy"
+    },
+    {
+      "symbol": "PG",
+      "qty": 55,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612011230-JNJ-sell",
+      "id": "9c873088-33fb-4d55-a3e4-cf3be511f85b",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011230-KO-sell",
+      "id": "8d70ca00-670f-46e3-817a-83740897a57a",
+      "symbol": "KO",
+      "qty": 100,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011230-LLY-sell",
+      "id": "efec9b66-4ee5-403f-969c-0d766fd6027f",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011230-UNH-sell",
+      "id": "c1a1c9ed-185a-4438-bec5-f53fffda07de",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011230-CVX-buy",
+      "id": "92b6026a-3b2a-4cf2-86be-b950e936b08e",
+      "symbol": "CVX",
+      "qty": 44,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011230-MSFT-buy",
+      "id": "99a9150d-7f4e-43c3-a59c-a5b7fc2f7301",
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011230-NVDA-buy",
+      "id": "7405d814-ee74-4f3f-8e1d-e686f87b58d2",
+      "symbol": "NVDA",
+      "qty": 60,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612011230-PG-buy",
+      "id": "ce82e10b-7119-4392-be6a-b8601be17278",
+      "symbol": "PG",
+      "qty": 55,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0425,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 12:30:00-05:00",
+  "hold_day": false,
+  "equity": 96559.23,
+  "targets": {
+    "MSFT": 0.1,
+    "NVDA": 0.1,
+    "CVX": 0.1,
+    "PG": 0.1,
+    "WMT": 0.1
+  },
+  "prices": {
+    "MSFT": 474.51,
+    "NVDA": 157.305,
+    "UNH": 349.82,
+    "LLY": 1402.295,
+    "JNJ": 269.265,
+    "CVX": 213.53,
+    "PG": 171.08,
+    "KO": 94.58,
+    "WMT": 126.985
+  }
+}

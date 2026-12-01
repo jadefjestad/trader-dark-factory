@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-12-01T16:15:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "AMZN",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612011100-AMZN-buy",
+      "id": "aa40bdf9-5f40-46df-bae9-69aed7b38c1e",
+      "symbol": "AMZN",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0304,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 11:00:00-05:00",
+  "hold_day": false,
+  "equity": 97064.71,
+  "targets": {
+    "AMZN": 0.1,
+    "META": 0.1,
+    "AVGO": 0.1,
+    "HD": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "AMZN": 257.04,
+    "META": 648.57,
+    "AVGO": 343.03,
+    "HD": 357.54,
+    "CSCO": 100.85
+  }
+}

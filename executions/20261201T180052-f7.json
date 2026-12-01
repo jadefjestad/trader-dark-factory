@@ -1,0 +1,45 @@
+{
+  "started_at": "2026-12-01T18:00:50+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612011245-LLY-buy",
+      "id": "937496a8-4198-4cb9-8f0e-ee35df892dc4",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0475,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 12:45:00-05:00",
+  "hold_day": false,
+  "equity": 95511.62,
+  "targets": {
+    "NVDA": 0.1,
+    "LLY": 0.1,
+    "MRK": 0.1,
+    "CVX": 0.1
+  },
+  "prices": {
+    "NVDA": 156.78,
+    "LLY": 1403.27,
+    "MRK": 143.54,
+    "CVX": 213.41
+  }
+}

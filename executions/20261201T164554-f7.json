@@ -1,0 +1,40 @@
+{
+  "started_at": "2026-12-01T16:45:52+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "GOOGL",
+      "qty": 31,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612011130-GOOGL-sell",
+      "id": "4aafb0f2-f1ba-4275-be3e-708870c22090",
+      "symbol": "GOOGL",
+      "qty": 31,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0467,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 11:30:00-05:00",
+  "hold_day": false,
+  "equity": 95589.63,
+  "targets": {
+    "MA": 0.1
+  },
+  "prices": {
+    "GOOGL": 298.55,
+    "MA": 662.12
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "started_at": "2026-12-01T14:45:51+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "NVDA",
+      "qty": 61,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612010930-NVDA-sell",
+      "id": "a7cfef56-82af-448a-8ddc-3fa8714528bb",
+      "symbol": "NVDA",
+      "qty": 61,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0469,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-01 09:30:00-05:00",
+  "hold_day": false,
+  "equity": 95565.72,
+  "targets": {},
+  "prices": {
+    "NVDA": 157.45
+  }
+}
