@@ -1,0 +1,99 @@
+{
+  "started_at": "2026-12-01T15:10:26+00:00",
+  "fund": 3,
+  "fund_name": "\ud83d\udd96 Live Long and Profit",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 3,
+      "side": "sell"
+    },
+    {
+      "symbol": "ADBE",
+      "qty": 3,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f3-20261201-46675598852-1-AVGO-sell",
+      "id": "e25aec7a-f864-4b2a-9474-832e5ab35199",
+      "symbol": "AVGO",
+      "qty": 3,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f3-20261201-46675598852-1-ADBE-buy",
+      "id": "cfda867e-274d-4022-92bd-198d33ca007e",
+      "symbol": "ADBE",
+      "qty": 3,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0446,
+  "strategy": {
+    "name": "earnings_announcement_premium",
+    "ref": "strategies/candidates/earnings_announcement_premium.py",
+    "experiment_id": "pr87-6530167-earnings_announcement_premium-r37243169062-1"
+  },
+  "signal_bar": "2026-11-30",
+  "hold_day": false,
+  "equity": 99866.58,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.0,
+    "MSFT": 0.0,
+    "NVDA": 0.0,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.125,
+    "JPM": 0.0,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.0,
+    "LLY": 0.0,
+    "JNJ": 0.0,
+    "MRK": 0.0,
+    "XOM": 0.0,
+    "CVX": 0.0,
+    "PG": 0.0,
+    "KO": 0.0,
+    "PEP": 0.0,
+    "COST": 0.0,
+    "WMT": 0.0,
+    "HD": 0.0,
+    "BAC": 0.0,
+    "ADBE": 0.125,
+    "CSCO": 0.0
+  },
+  "prices": {
+    "AAPL": 349.9,
+    "MSFT": 480.46,
+    "NVDA": 157.36,
+    "AMZN": 257.89,
+    "GOOGL": 298.67,
+    "META": 647.03,
+    "AVGO": 336.19,
+    "JPM": 324.19,
+    "V": 426.54,
+    "MA": 662.19,
+    "UNH": 350.18,
+    "LLY": 1397.985,
+    "JNJ": 268.805,
+    "MRK": 143.74,
+    "XOM": 162.42,
+    "CVX": 213.515,
+    "PG": 171.835,
+    "KO": 94.695,
+    "PEP": 141.19,
+    "COST": 1072.87,
+    "WMT": 127.47,
+    "HD": 354.845,
+    "BAC": 49.09,
+    "ADBE": 222.28,
+    "CSCO": 99.14
+  }
+}

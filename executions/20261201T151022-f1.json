@@ -1,0 +1,140 @@
+{
+  "started_at": "2026-12-01T15:09:18+00:00",
+  "fund": 1,
+  "fund_name": "\ud83d\udc80 Darth Trader",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f1-20261201-46675598852-1-ADBE-sell",
+      "id": "65432725-f21d-480a-84ab-3b5e0c84a480",
+      "symbol": "ADBE",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f1-20261201-46675598852-1-GOOGL-sell",
+      "id": "ba326240-d031-45da-bdce-6b87f0bfdd52",
+      "symbol": "GOOGL",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f1-20261201-46675598852-1-UNH-sell",
+      "id": "6b58168d-3d5e-44e6-b616-94c2d5c090ce",
+      "symbol": "UNH",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f1-20261201-46675598852-1-JPM-buy",
+      "id": "fb078328-8bdc-4352-843c-7145de32716c",
+      "symbol": "JPM",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261201-46675598852-1-MSFT-buy",
+      "id": "49736a7f-2c2b-4d74-b250-30278fe979fe",
+      "symbol": "MSFT",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0058,
+  "strategy": {
+    "name": "invvolresid_lcrankwt",
+    "ref": "strategies/candidates/invvolresid_lcrankwt.py",
+    "experiment_id": "pr443-0639324-invvolresid_lcrankwt-r41208445960-1"
+  },
+  "champion": {
+    "name": "invvolresid_lcrankwt",
+    "ref": "strategies/candidates/invvolresid_lcrankwt.py",
+    "experiment_id": "pr443-0639324-invvolresid_lcrankwt-r41208445960-1"
+  },
+  "signal_bar": "2026-11-30",
+  "hold_day": false,
+  "equity": 103301.86,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.0,
+    "MSFT": 0.004769110939727341,
+    "NVDA": 0.004769110939727341,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.0,
+    "JPM": 0.004769110939727341,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.010250790148665777,
+    "LLY": 0.0,
+    "JNJ": 0.007749043119527523,
+    "MRK": 0.006512168510601123,
+    "XOM": 0.011780055007175924,
+    "CVX": 0.012529512260853335,
+    "PG": 0.0,
+    "KO": 0.010873222663640715,
+    "PEP": 0.0,
+    "COST": 0.0,
+    "WMT": 0.0,
+    "HD": 0.0,
+    "BAC": 0.004769110939727341,
+    "ADBE": 0.0,
+    "CSCO": 0.005043684543044647
+  },
+  "prices": {
+    "AAPL": 349.85,
+    "MSFT": 480.445,
+    "NVDA": 157.34,
+    "AMZN": 257.82,
+    "GOOGL": 298.545,
+    "META": 647.03,
+    "AVGO": 336.265,
+    "JPM": 324.19,
+    "V": 426.54,
+    "MA": 662.19,
+    "UNH": 350.095,
+    "LLY": 1398.1,
+    "JNJ": 268.805,
+    "MRK": 143.8,
+    "XOM": 162.435,
+    "CVX": 213.515,
+    "PG": 171.835,
+    "KO": 94.675,
+    "PEP": 141.19,
+    "COST": 1072.87,
+    "WMT": 127.45,
+    "HD": 354.79,
+    "BAC": 49.09,
+    "ADBE": 222.28,
+    "CSCO": 99.14
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "started_at": "2026-12-01T15:10:22+00:00",
+  "fund": 2,
+  "fund_name": "\u2b1b The Empire Strikes Black",
+  "dry_run": false,
+  "status": "submitted 7 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "ADBE",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "symbol": "KO",
+      "qty": 2,
+      "side": "buy"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f2-20261201-46675598852-1-AVGO-sell",
+      "id": "33cc7861-a5f6-4f60-91e8-4a21a55c071b",
+      "symbol": "AVGO",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261201-46675598852-1-CSCO-sell",
+      "id": "e398bdb9-3a6c-4dce-958a-2d9cc2c137b1",
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261201-46675598852-1-CVX-sell",
+      "id": "45c6c7f6-2d65-4c79-8a87-624949e22060",
+      "symbol": "CVX",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261201-46675598852-1-MRK-sell",
+      "id": "d536969f-c8f6-44e7-a7be-b4472e566212",
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261201-46675598852-1-ADBE-buy",
+      "id": "82d4ac7b-1261-410a-8b58-5a6e19843188",
+      "symbol": "ADBE",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f2-20261201-46675598852-1-KO-buy",
+      "id": "20c40bee-ce29-4a73-87ca-589dd97fece3",
+      "symbol": "KO",
+      "qty": 2,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f2-20261201-46675598852-1-WMT-buy",
+      "id": "4bb99ee0-d26f-4e9f-ac85-ddde5d1fe40c",
+      "symbol": "WMT",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0354,
+  "strategy": {
+    "name": "residual_momentum_announcement_blend",
+    "ref": "strategies/candidates/residual_momentum_announcement_blend.py",
+    "experiment_id": "pr90-8040a1f-residual_momentum_announcement_blend-r37243483853-1"
+  },
+  "signal_bar": "2026-11-30",
+  "hold_day": false,
+  "equity": 99931.3,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.0,
+    "MSFT": 0.0,
+    "NVDA": 0.0,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.0625,
+    "JPM": 0.0,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.04359781116493681,
+    "LLY": 0.0,
+    "JNJ": 0.04359781116493681,
+    "MRK": 0.04359781116493681,
+    "XOM": 0.04359781116493681,
+    "CVX": 0.04359781116493681,
+    "PG": 0.0,
+    "KO": 0.04359781116493681,
+    "PEP": 0.0,
+    "COST": 0.0,
+    "WMT": 0.04359781116493681,
+    "HD": 0.0,
+    "BAC": 0.0,
+    "ADBE": 0.0625,
+    "CSCO": 0.04359781116493681
+  },
+  "prices": {
+    "AAPL": 349.91,
+    "MSFT": 480.495,
+    "NVDA": 157.34,
+    "AMZN": 257.9,
+    "GOOGL": 298.67,
+    "META": 647.03,
+    "AVGO": 336.265,
+    "JPM": 324.19,
+    "V": 426.54,
+    "MA": 662.19,
+    "UNH": 350.18,
+    "LLY": 1397.985,
+    "JNJ": 268.805,
+    "MRK": 143.8,
+    "XOM": 162.42,
+    "CVX": 213.515,
+    "PG": 171.835,
+    "KO": 94.685,
+    "PEP": 141.19,
+    "COST": 1072.87,
+    "WMT": 127.47,
+    "HD": 354.845,
+    "BAC": 49.09,
+    "ADBE": 222.28,
+    "CSCO": 99.14
+  }
+}
