@@ -1,0 +1,89 @@
+{
+  "started_at": "2026-12-02T14:45:50+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "CVX",
+      "qty": 44,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 60,
+      "side": "sell"
+    },
+    {
+      "symbol": "PG",
+      "qty": 55,
+      "side": "sell"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 74,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612020930-CVX-sell",
+      "id": "7cd8cbbf-87bc-4548-9d57-61b55b59e4a2",
+      "symbol": "CVX",
+      "qty": 44,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612020930-MSFT-sell",
+      "id": "4aa533ba-7ade-4ae3-8574-a2ea66ce9598",
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612020930-NVDA-sell",
+      "id": "90e5ae41-efc9-4e91-8ebd-01d3dd906111",
+      "symbol": "NVDA",
+      "qty": 60,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612020930-PG-sell",
+      "id": "7302d90e-c021-4e9a-accc-75c257c72659",
+      "symbol": "PG",
+      "qty": 55,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612020930-WMT-sell",
+      "id": "6f69f595-ed6d-476f-82c8-e22e8dbb252f",
+      "symbol": "WMT",
+      "qty": 74,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0441,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 09:30:00-05:00",
+  "hold_day": false,
+  "equity": 96397.78,
+  "targets": {},
+  "prices": {
+    "MSFT": 472.62,
+    "NVDA": 150.67,
+    "CVX": 216.25,
+    "PG": 172.66,
+    "WMT": 128.2
+  }
+}

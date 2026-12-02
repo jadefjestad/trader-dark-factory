@@ -1,0 +1,46 @@
+{
+  "started_at": "2026-12-02T17:00:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612021145-LLY-sell",
+      "id": "d7b03895-f8af-4bdd-9f7e-d6563deb7a93",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.035,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 11:45:00-05:00",
+  "hold_day": false,
+  "equity": 96609.05,
+  "targets": {
+    "UNH": 0.1,
+    "JNJ": 0.1,
+    "PG": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "UNH": 357.21,
+    "LLY": 1413.64,
+    "JNJ": 270.13,
+    "PG": 173.815,
+    "CSCO": 101.46
+  }
+}

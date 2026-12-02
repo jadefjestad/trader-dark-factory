@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-12-02T16:30:58+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612021115-JNJ-buy",
+      "id": "302af6de-ec2d-4db6-a2c4-caa17ded2d4a",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0343,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 11:15:00-05:00",
+  "hold_day": false,
+  "equity": 96673.2,
+  "targets": {
+    "UNH": 0.1,
+    "LLY": 0.1,
+    "JNJ": 0.1,
+    "PG": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "UNH": 358.1,
+    "LLY": 1419.5,
+    "JNJ": 270.59,
+    "PG": 173.685,
+    "CSCO": 101.32
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-02T16:15:50+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 42,
+      "side": "buy"
+    },
+    {
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 32,
+      "side": "buy"
+    },
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 74,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612021100-ADBE-buy",
+      "id": "7741a3f6-1ab5-41c5-8f91-e16959d2a971",
+      "symbol": "ADBE",
+      "qty": 42,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021100-AMZN-buy",
+      "id": "3614b00d-e111-4d0f-abde-582ce7838525",
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021100-GOOGL-buy",
+      "id": "655699e6-40f6-43e6-9c9e-8e3cb43ea737",
+      "symbol": "GOOGL",
+      "qty": 32,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021100-META-buy",
+      "id": "6d91cf1c-2573-4394-ace8-9df1363b4ac8",
+      "symbol": "META",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021100-WMT-buy",
+      "id": "62cba0bc-6d9e-4ae7-8431-d6acff48e247",
+      "symbol": "WMT",
+      "qty": 74,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0442,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 11:00:00-05:00",
+  "hold_day": false,
+  "equity": 96389.94,
+  "targets": {
+    "AMZN": 0.1,
+    "GOOGL": 0.1,
+    "META": 0.1,
+    "WMT": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "AMZN": 263.13,
+    "GOOGL": 293.8,
+    "META": 642.75,
+    "WMT": 127.605,
+    "ADBE": 222.01
+  }
+}

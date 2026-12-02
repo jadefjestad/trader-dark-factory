@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-12-02T15:30:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "symbol": "PG",
+      "qty": 54,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612021015-LLY-buy",
+      "id": "c35d75f5-9d55-46dd-97e8-416076758148",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612021015-PG-buy",
+      "id": "310df14b-37f3-4a57-ba1f-46dc9402dc78",
+      "symbol": "PG",
+      "qty": 54,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.034,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 10:15:00-05:00",
+  "hold_day": false,
+  "equity": 96708.73,
+  "targets": {
+    "LLY": 0.1,
+    "PG": 0.1
+  },
+  "prices": {
+    "LLY": 1418.98,
+    "PG": 173.08
+  }
+}

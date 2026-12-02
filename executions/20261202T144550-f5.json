@@ -1,0 +1,89 @@
+{
+  "started_at": "2026-12-02T14:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "JNJ",
+      "qty": 34,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 60,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 66,
+      "side": "sell"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 73,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612020930-JNJ-sell",
+      "id": "19440e30-8baa-41c2-978f-b21da937eb1f",
+      "symbol": "JNJ",
+      "qty": 34,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612020930-MSFT-sell",
+      "id": "6b53de24-c272-4470-85dd-23f2efda2d7b",
+      "symbol": "MSFT",
+      "qty": 19,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612020930-NVDA-sell",
+      "id": "ab6a603b-008b-4d63-a75f-cd234edffc3c",
+      "symbol": "NVDA",
+      "qty": 60,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612020930-PEP-sell",
+      "id": "48b35fe9-051e-4931-b419-ae493533690c",
+      "symbol": "PEP",
+      "qty": 66,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612020930-WMT-sell",
+      "id": "e67ad002-e7c8-44f0-bb1b-a434043d7601",
+      "symbol": "WMT",
+      "qty": 73,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0498,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 09:30:00-05:00",
+  "hold_day": false,
+  "equity": 95607.17,
+  "targets": {},
+  "prices": {
+    "MSFT": 472.785,
+    "NVDA": 150.59,
+    "JNJ": 269.9,
+    "PEP": 142.44,
+    "WMT": 128.24
+  }
+}

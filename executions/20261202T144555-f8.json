@@ -1,0 +1,89 @@
+{
+  "started_at": "2026-12-02T14:45:53+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 27,
+      "side": "sell"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 93,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 31,
+      "side": "sell"
+    },
+    {
+      "symbol": "HD",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612020930-AVGO-sell",
+      "id": "9cdd804a-c49f-4946-8022-5f3076fc5937",
+      "symbol": "AVGO",
+      "qty": 27,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612020930-CSCO-sell",
+      "id": "75b4d512-b0d9-44e5-93af-0ccf14215a04",
+      "symbol": "CSCO",
+      "qty": 93,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612020930-GOOGL-sell",
+      "id": "28a71880-6925-49d6-87b6-009f04cbe477",
+      "symbol": "GOOGL",
+      "qty": 31,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612020930-HD-sell",
+      "id": "a2213355-e93e-48ae-a70f-469d922c2531",
+      "symbol": "HD",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612020930-META-sell",
+      "id": "d85fec41-6487-48dc-b07d-aac189770117",
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0339,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 09:30:00-05:00",
+  "hold_day": false,
+  "equity": 96715.36,
+  "targets": {},
+  "prices": {
+    "GOOGL": 295.385,
+    "META": 647.78,
+    "AVGO": 337.86,
+    "HD": 356.18,
+    "CSCO": 100.79
+  }
+}

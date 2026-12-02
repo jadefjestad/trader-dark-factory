@@ -1,0 +1,57 @@
+{
+  "started_at": "2026-12-02T15:45:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "COST",
+      "qty": 8,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612021030-COST-buy",
+      "id": "761b7ffb-2d2b-40b2-8ae9-64de48603370",
+      "symbol": "COST",
+      "qty": 8,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612021030-UNH-buy",
+      "id": "943ffe70-b511-46d5-89f2-343d6f474e78",
+      "symbol": "UNH",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.034,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 10:30:00-05:00",
+  "hold_day": false,
+  "equity": 96708.79,
+  "targets": {
+    "UNH": 0.1,
+    "LLY": 0.1,
+    "PG": 0.1,
+    "COST": 0.1
+  },
+  "prices": {
+    "UNH": 358.025,
+    "LLY": 1418.63,
+    "PG": 173.19,
+    "COST": 1090.29
+  }
+}

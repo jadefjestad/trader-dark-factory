@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-12-02T17:30:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "GOOGL",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 65,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612021215-GOOGL-sell",
+      "id": "eacd5a57-2439-4da9-aa8a-80168943db04",
+      "symbol": "GOOGL",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612021215-MRK-buy",
+      "id": "8885e8c7-e05e-4bc8-a96f-90140df81191",
+      "symbol": "MRK",
+      "qty": 65,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0485,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 12:15:00-05:00",
+  "hold_day": false,
+  "equity": 95738.23,
+  "targets": {
+    "AMZN": 0.1,
+    "GOOGL": 0.1,
+    "JPM": 0.1,
+    "MRK": 0.1,
+    "BAC": 0.1
+  },
+  "prices": {
+    "AMZN": 261.845,
+    "GOOGL": 293.2,
+    "JPM": 326.27,
+    "MRK": 144.24,
+    "BAC": 48.95
+  }
+}
