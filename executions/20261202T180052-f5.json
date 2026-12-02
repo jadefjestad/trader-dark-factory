@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-12-02T18:00:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "GOOGL",
+      "qty": 31,
+      "side": "sell"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612021245-GOOGL-sell",
+      "id": "7f959ff2-4b53-4e91-b441-847f33e812fb",
+      "symbol": "GOOGL",
+      "qty": 31,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612021245-JNJ-buy",
+      "id": "8b5825ab-e180-4758-af61-4c4f92d377ab",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0484,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 12:45:00-05:00",
+  "hold_day": false,
+  "equity": 95743.67,
+  "targets": {
+    "AMZN": 0.1,
+    "JPM": 0.1,
+    "JNJ": 0.1,
+    "MRK": 0.1,
+    "BAC": 0.1
+  },
+  "prices": {
+    "AMZN": 261.835,
+    "GOOGL": 293.38,
+    "JPM": 326.53,
+    "JNJ": 267.81,
+    "MRK": 143.89,
+    "BAC": 49.02
+  }
+}

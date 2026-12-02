@@ -1,0 +1,44 @@
+{
+  "started_at": "2026-12-02T18:45:51+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "UNH",
+      "qty": 26,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612021330-UNH-sell",
+      "id": "36486feb-0b48-44fa-b8db-4c9e81254dde",
+      "symbol": "UNH",
+      "qty": 26,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0487,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 13:30:00-05:00",
+  "hold_day": false,
+  "equity": 95391.87,
+  "targets": {
+    "LLY": 0.1,
+    "MRK": 0.1,
+    "CVX": 0.1
+  },
+  "prices": {
+    "UNH": 359.07,
+    "LLY": 1405.12,
+    "MRK": 141.94,
+    "CVX": 216.31
+  }
+}

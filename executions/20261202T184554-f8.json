@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-12-02T18:45:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612021330-CSCO-buy",
+      "id": "26b4db52-cf4c-490e-8b8a-2f6572bf0a2e",
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612021330-UNH-buy",
+      "id": "4491cfa6-7d89-46a9-a47e-92536f24f43f",
+      "symbol": "UNH",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0357,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 13:30:00-05:00",
+  "hold_day": false,
+  "equity": 96533.82,
+  "targets": {
+    "AVGO": 0.1,
+    "UNH": 0.1,
+    "PG": 0.1,
+    "COST": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "AVGO": 342.245,
+    "UNH": 359.065,
+    "PG": 174.15,
+    "COST": 1089.59,
+    "CSCO": 101.68
+  }
+}

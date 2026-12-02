@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-02T20:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "sell"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 65,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612021545-AMZN-sell",
+      "id": "c34496bf-f177-4559-97aa-d2cc21c30865",
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612021545-JNJ-sell",
+      "id": "17f85b38-4b27-479e-b822-a2800eba80c6",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612021545-JPM-sell",
+      "id": "fa778996-ed63-4c98-9c14-09c19fdceae5",
+      "symbol": "JPM",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612021545-LLY-sell",
+      "id": "629fdada-d8d1-464f-8e1a-9117d944a788",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612021545-MRK-sell",
+      "id": "5250d337-14b3-4a39-ab13-ba06f3ab5945",
+      "symbol": "MRK",
+      "qty": 65,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0492,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 95667.15,
+  "targets": {},
+  "prices": {
+    "AMZN": 261.51,
+    "JPM": 325.9,
+    "LLY": 1409.11,
+    "JNJ": 267.35,
+    "MRK": 142.9
+  }
+}

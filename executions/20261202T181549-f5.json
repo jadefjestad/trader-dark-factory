@@ -1,0 +1,46 @@
+{
+  "started_at": "2026-12-02T18:15:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "BAC",
+      "qty": 191,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612021300-BAC-sell",
+      "id": "207e8eed-20d5-465e-8843-e97260bb0bcf",
+      "symbol": "BAC",
+      "qty": 191,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0481,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 13:00:00-05:00",
+  "hold_day": false,
+  "equity": 95773.04,
+  "targets": {
+    "AMZN": 0.1,
+    "JPM": 0.1,
+    "JNJ": 0.1,
+    "MRK": 0.1
+  },
+  "prices": {
+    "AMZN": 261.925,
+    "JPM": 327.06,
+    "JNJ": 267.94,
+    "MRK": 143.79,
+    "BAC": 49.125
+  }
+}

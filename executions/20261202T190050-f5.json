@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-12-02T19:00:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612021345-MRK-sell",
+      "id": "855dfdb5-b47a-49f8-9cb1-a39624fe9973",
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0493,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 13:45:00-05:00",
+  "hold_day": false,
+  "equity": 95651.72,
+  "targets": {
+    "AMZN": 0.1,
+    "JPM": 0.1,
+    "LLY": 0.1,
+    "JNJ": 0.1,
+    "MRK": 0.1
+  },
+  "prices": {
+    "AMZN": 261.45,
+    "JPM": 326.31,
+    "LLY": 1406.97,
+    "JNJ": 267.77,
+    "MRK": 142.475
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "started_at": "2026-12-02T20:45:48+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "CVX",
+      "qty": 43,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 65,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612021545-CVX-sell",
+      "id": "43cc33de-22f2-42ad-875f-5bbae1d6c0ae",
+      "symbol": "CVX",
+      "qty": 43,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612021545-PEP-sell",
+      "id": "3513752a-ccfd-4fcf-a20b-431ac8257b48",
+      "symbol": "PEP",
+      "qty": 65,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0488,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 95378.4,
+  "targets": {},
+  "prices": {
+    "CVX": 215.15,
+    "PEP": 141.605
+  }
+}

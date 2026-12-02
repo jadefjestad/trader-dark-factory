@@ -1,0 +1,45 @@
+{
+  "started_at": "2026-12-02T19:15:55+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "PEP",
+      "qty": 65,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612021400-PEP-buy",
+      "id": "f6c3e68f-cd87-4b3d-b43b-12f43a80a2ec",
+      "symbol": "PEP",
+      "qty": 65,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0482,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 14:00:00-05:00",
+  "hold_day": false,
+  "equity": 95439.09,
+  "targets": {
+    "LLY": 0.1,
+    "MRK": 0.1,
+    "CVX": 0.1,
+    "PEP": 0.1
+  },
+  "prices": {
+    "LLY": 1408.51,
+    "MRK": 142.94,
+    "CVX": 215.64,
+    "PEP": 142.34
+  }
+}

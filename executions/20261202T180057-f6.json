@@ -1,0 +1,160 @@
+{
+  "started_at": "2026-12-02T18:00:52+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 10 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 42,
+      "side": "sell"
+    },
+    {
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 32,
+      "side": "sell"
+    },
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 74,
+      "side": "sell"
+    },
+    {
+      "symbol": "BAC",
+      "qty": 192,
+      "side": "buy"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 65,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612021245-ADBE-sell",
+      "id": "a8ad1506-4b36-44a2-84d9-3e98c3ad8788",
+      "symbol": "ADBE",
+      "qty": 42,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-AMZN-sell",
+      "id": "10a6b937-3940-4a28-a087-dc89a8f2b1d5",
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-GOOGL-sell",
+      "id": "7c64768a-cba7-40e1-8af3-b953479e3dbf",
+      "symbol": "GOOGL",
+      "qty": 32,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-META-sell",
+      "id": "a258763d-6794-46b8-8097-8358aee26b23",
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-WMT-sell",
+      "id": "86035b0b-8dba-4adb-98e9-896bc3acc663",
+      "symbol": "WMT",
+      "qty": 74,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-BAC-buy",
+      "id": "1315cd10-ce54-4d90-9b37-f5f05b9d81ea",
+      "symbol": "BAC",
+      "qty": 192,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-JNJ-buy",
+      "id": "e84c41b9-574d-4c7b-9c2c-765181e3df71",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-LLY-buy",
+      "id": "b9c0c689-085d-4342-bde3-a779927ca3c5",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-MRK-buy",
+      "id": "720f99e5-7ad8-4be7-9f3f-cc2fcfd7684c",
+      "symbol": "MRK",
+      "qty": 65,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612021245-UNH-buy",
+      "id": "d0a32cf7-57fd-463b-9353-f052380d069b",
+      "symbol": "UNH",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0442,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 12:45:00-05:00",
+  "hold_day": true,
+  "equity": 96391.14,
+  "targets": {
+    "UNH": 0.1,
+    "LLY": 0.1,
+    "JNJ": 0.1,
+    "MRK": 0.1,
+    "BAC": 0.1
+  },
+  "prices": {
+    "AMZN": 261.81,
+    "GOOGL": 293.33,
+    "META": 644.6,
+    "UNH": 356.17,
+    "LLY": 1407.425,
+    "JNJ": 267.81,
+    "MRK": 143.89,
+    "WMT": 128.11,
+    "BAC": 49.015,
+    "ADBE": 222.495
+  }
+}

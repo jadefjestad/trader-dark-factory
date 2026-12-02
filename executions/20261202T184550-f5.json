@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-12-02T18:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612021330-LLY-buy",
+      "id": "25b32968-c9bb-4e44-89e6-49bcd3a411ce",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612021330-MRK-buy",
+      "id": "3fb4d07d-7d5a-4604-aa21-89f9304f4b78",
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0498,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-02 13:30:00-05:00",
+  "hold_day": false,
+  "equity": 95601.81,
+  "targets": {
+    "AMZN": 0.1,
+    "JPM": 0.1,
+    "LLY": 0.1,
+    "JNJ": 0.1,
+    "MRK": 0.1
+  },
+  "prices": {
+    "AMZN": 261.59,
+    "JPM": 326.14,
+    "LLY": 1405.53,
+    "JNJ": 267.48,
+    "MRK": 141.94
+  }
+}
