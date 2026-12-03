@@ -1,0 +1,72 @@
+{
+  "started_at": "2026-12-03T19:30:59+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "AMZN",
+      "qty": 36,
+      "side": "sell"
+    },
+    {
+      "symbol": "ADBE",
+      "qty": 43,
+      "side": "buy"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612031415-AMZN-sell",
+      "id": "605fe5f8-72c2-4de2-b198-bdd7ba0f984b",
+      "symbol": "AMZN",
+      "qty": 36,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612031415-ADBE-buy",
+      "id": "9d8f7df4-72c0-4159-bf39-4e96f04b2bdc",
+      "symbol": "ADBE",
+      "qty": 43,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612031415-CSCO-buy",
+      "id": "275cdada-db2f-4c66-ae97-c649b3a3c82c",
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0355,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 14:15:00-05:00",
+  "hold_day": false,
+  "equity": 96558.56,
+  "targets": {
+    "JPM": 0.1,
+    "PG": 0.1,
+    "BAC": 0.1,
+    "ADBE": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "AMZN": 258.33,
+    "JPM": 321.84,
+    "PG": 174.81,
+    "BAC": 47.77,
+    "ADBE": 218.02,
+    "CSCO": 109.93
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "started_at": "2026-12-03T20:45:49+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 86,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 29,
+      "side": "sell"
+    },
+    {
+      "symbol": "PG",
+      "qty": 54,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612031545-CSCO-sell",
+      "id": "862cd90d-74c4-4483-abb7-bf90ecc8cbce",
+      "symbol": "CSCO",
+      "qty": 86,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612031545-JPM-sell",
+      "id": "7f866378-3846-45c9-bd32-30b29e0a1e28",
+      "symbol": "JPM",
+      "qty": 29,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612031545-PG-sell",
+      "id": "d199e8e0-52fc-4493-a0a8-3dab4ea3031c",
+      "symbol": "PG",
+      "qty": 54,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0365,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96454.5,
+  "targets": {},
+  "prices": {
+    "JPM": 321.36,
+    "PG": 174.97,
+    "CSCO": 109.59
+  }
+}

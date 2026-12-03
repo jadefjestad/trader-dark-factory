@@ -1,0 +1,57 @@
+{
+  "started_at": "2026-12-03T18:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 27,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 25,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612031330-AVGO-buy",
+      "id": "40f297ca-dcdb-4549-9a41-8efcc5dbbd60",
+      "symbol": "AVGO",
+      "qty": 27,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612031330-UNH-buy",
+      "id": "97ebcc3b-9a78-4a6f-9c1b-8e039e7cb437",
+      "symbol": "UNH",
+      "qty": 25,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0482,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 13:30:00-05:00",
+  "hold_day": false,
+  "equity": 95762.65,
+  "targets": {
+    "AVGO": 0.1,
+    "UNH": 0.1,
+    "LLY": 0.1,
+    "JNJ": 0.1
+  },
+  "prices": {
+    "AVGO": 339.37,
+    "UNH": 362.32,
+    "LLY": 1384.44,
+    "JNJ": 263.81
+  }
+}

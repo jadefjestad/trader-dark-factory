@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-12-03T20:15:53+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "UNH",
+      "qty": 25,
+      "side": "sell"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612031500-UNH-sell",
+      "id": "e3f33f27-cad0-488d-9942-a92d1cf7db7d",
+      "symbol": "UNH",
+      "qty": 25,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612031500-CSCO-buy",
+      "id": "122e5740-a275-4444-aac8-12904a733347",
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0499,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 15:00:00-05:00",
+  "hold_day": false,
+  "equity": 95265.53,
+  "targets": {
+    "CSCO": 0.1
+  },
+  "prices": {
+    "UNH": 362.745,
+    "CSCO": 109.495
+  }
+}

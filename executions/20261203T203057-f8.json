@@ -1,0 +1,57 @@
+{
+  "started_at": "2026-12-03T20:30:55+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 43,
+      "side": "sell"
+    },
+    {
+      "symbol": "BAC",
+      "qty": 198,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612031515-ADBE-sell",
+      "id": "587d8c9e-e4aa-4f41-9231-7e8a628990ef",
+      "symbol": "ADBE",
+      "qty": 43,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612031515-BAC-sell",
+      "id": "be10bb42-cd59-48da-a8da-41d7237cebe0",
+      "symbol": "BAC",
+      "qty": 198,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0365,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 15:15:00-05:00",
+  "hold_day": false,
+  "equity": 96458.42,
+  "targets": {
+    "JPM": 0.1,
+    "PG": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "JPM": 321.16,
+    "PG": 174.83,
+    "BAC": 47.59,
+    "ADBE": 217.17,
+    "CSCO": 109.81
+  }
+}

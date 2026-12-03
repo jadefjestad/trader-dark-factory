@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-12-03T17:00:53+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "COST",
+      "qty": 8,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 25,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612031145-COST-buy",
+      "id": "f0601db1-0891-418c-8a9d-1aa847c4dd73",
+      "symbol": "COST",
+      "qty": 8,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612031145-UNH-buy",
+      "id": "393cce4b-c119-4402-9ce4-3ae785133525",
+      "symbol": "UNH",
+      "qty": 25,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0489,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 11:45:00-05:00",
+  "hold_day": false,
+  "equity": 95372.21,
+  "targets": {
+    "UNH": 0.1,
+    "COST": 0.1
+  },
+  "prices": {
+    "UNH": 363.39,
+    "COST": 1096.835
+  }
+}

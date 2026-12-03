@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-03T16:15:51+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 66,
+      "side": "buy"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "buy"
+    },
+    {
+      "symbol": "XOM",
+      "qty": 58,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612031100-JNJ-buy",
+      "id": "c9f57312-d82c-4cdb-a43a-69969064b702",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612031100-LLY-buy",
+      "id": "d155b5de-e8df-45e5-a3de-22f20f20c1dd",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612031100-MRK-buy",
+      "id": "b3da4be0-1bf7-4616-b013-e170ecbbbd72",
+      "symbol": "MRK",
+      "qty": 66,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612031100-MSFT-buy",
+      "id": "ead6c719-5217-4b31-867b-25d496036d00",
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612031100-XOM-buy",
+      "id": "e06b66e1-e330-4572-a4bb-7e13bcdfeb37",
+      "symbol": "XOM",
+      "qty": 58,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0447,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 11:00:00-05:00",
+  "hold_day": false,
+  "equity": 96341.16,
+  "targets": {
+    "MSFT": 0.1,
+    "LLY": 0.1,
+    "JNJ": 0.1,
+    "MRK": 0.1,
+    "XOM": 0.1
+  },
+  "prices": {
+    "MSFT": 466.54,
+    "LLY": 1378.98,
+    "JNJ": 263.59,
+    "MRK": 141.38,
+    "XOM": 161.825
+  }
+}

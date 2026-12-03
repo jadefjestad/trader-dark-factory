@@ -1,0 +1,42 @@
+{
+  "started_at": "2026-12-03T20:15:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "NVDA",
+      "qty": 63,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612031500-NVDA-sell",
+      "id": "bb94dbcc-3894-476b-9ca1-aed2df06844b",
+      "symbol": "NVDA",
+      "qty": 63,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0464,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 15:00:00-05:00",
+  "hold_day": false,
+  "equity": 95946.89,
+  "targets": {
+    "UNH": 0.1,
+    "JNJ": 0.1
+  },
+  "prices": {
+    "NVDA": 149.625,
+    "UNH": 362.745,
+    "JNJ": 263.73
+  }
+}

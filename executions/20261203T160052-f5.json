@@ -1,0 +1,67 @@
+{
+  "started_at": "2026-12-03T16:00:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 66,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612031045-JNJ-buy",
+      "id": "cdfadf60-db10-4c71-a6d7-7033dc3ab704",
+      "symbol": "JNJ",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612031045-LLY-buy",
+      "id": "fb822d67-f2e1-4fbb-b05d-a0033449ace7",
+      "symbol": "LLY",
+      "qty": 6,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612031045-MRK-buy",
+      "id": "8f779a0d-8179-461f-af7d-66dcb1743330",
+      "symbol": "MRK",
+      "qty": 66,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0492,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 10:45:00-05:00",
+  "hold_day": false,
+  "equity": 95663.73,
+  "targets": {
+    "LLY": 0.1,
+    "JNJ": 0.1,
+    "MRK": 0.1
+  },
+  "prices": {
+    "LLY": 1376.75,
+    "JNJ": 263.04,
+    "MRK": 141.41
+  }
+}

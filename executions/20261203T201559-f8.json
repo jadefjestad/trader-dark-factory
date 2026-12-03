@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-12-03T20:15:57+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612031500-CSCO-buy",
+      "id": "ab396bd3-b064-4ebf-b411-aa20175d66db",
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0367,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-03 15:00:00-05:00",
+  "hold_day": false,
+  "equity": 96432.37,
+  "targets": {
+    "JPM": 0.1,
+    "PG": 0.1,
+    "BAC": 0.1,
+    "ADBE": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "JPM": 320.94,
+    "PG": 174.71,
+    "BAC": 47.645,
+    "ADBE": 217.2,
+    "CSCO": 109.495
+  }
+}
