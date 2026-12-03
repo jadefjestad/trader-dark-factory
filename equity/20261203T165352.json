@@ -1,0 +1,45 @@
+{
+  "taken_at": "2026-12-03T16:53:51+00:00",
+  "funds": {
+    "1": {
+      "equity": 103312.43,
+      "strategy": "invvolresid_lcrankwt"
+    },
+    "2": {
+      "equity": 100396.67,
+      "strategy": "residual_momentum_announcement_blend"
+    },
+    "3": {
+      "equity": 99883.11,
+      "strategy": "earnings_announcement_premium"
+    },
+    "4": {
+      "equity": 101743.38,
+      "strategy": "vol_target_momentum_10"
+    },
+    "5": {
+      "equity": 95645.89,
+      "strategy": "intraday_vwap_reversion"
+    },
+    "6": {
+      "equity": 96341.31,
+      "strategy": "intraday_hourly_reversal"
+    },
+    "7": {
+      "equity": 95372.21,
+      "strategy": "intraday_rsi_pullback"
+    },
+    "8": {
+      "equity": 96788.89,
+      "strategy": "intraday_vwap_trend"
+    },
+    "9": {
+      "equity": 102001.15,
+      "strategy": "equal_weight_buy_hold"
+    },
+    "10": {
+      "price": 739.36,
+      "strategy": "SPY benchmark"
+    }
+  }
+}
