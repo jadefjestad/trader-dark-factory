@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-12-15T17:00:59+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612151145-AVGO-buy",
+      "id": "c7381c13-d277-4b42-ab88-853df4fdabc9",
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0366,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-15 11:45:00-05:00",
+  "hold_day": false,
+  "equity": 96450.9,
+  "targets": {
+    "AVGO": 0.1
+  },
+  "prices": {
+    "AVGO": 356.2
+  }
+}

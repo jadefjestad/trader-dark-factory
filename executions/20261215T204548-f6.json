@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-15T20:45:46+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 47,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 7,
+      "side": "sell"
+    },
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "symbol": "PG",
+      "qty": 54,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612151545-ADBE-sell",
+      "id": "884ff71a-f65f-460a-907f-753d0c7da96b",
+      "symbol": "ADBE",
+      "qty": 47,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612151545-GOOGL-sell",
+      "id": "d495eb4e-2966-4b23-afb7-38219581ac44",
+      "symbol": "GOOGL",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612151545-LLY-sell",
+      "id": "9e2abbe7-cd2b-4589-9652-2f96e071bdf1",
+      "symbol": "LLY",
+      "qty": 7,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612151545-META-sell",
+      "id": "e5f01702-51b0-43d3-a931-1936501d1716",
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612151545-PG-sell",
+      "id": "ec412c2e-f75d-46ad-8803-a32ddf3e0e72",
+      "symbol": "PG",
+      "qty": 54,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0467,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96142.54,
+  "targets": {},
+  "prices": {
+    "GOOGL": 263.47,
+    "META": 663.54,
+    "LLY": 1355.495,
+    "PG": 172.025,
+    "ADBE": 198.89
+  }
+}

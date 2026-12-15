@@ -1,0 +1,85 @@
+{
+  "started_at": "2026-12-15T17:00:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 4 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 47,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 77,
+      "side": "sell"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 48,
+      "side": "buy"
+    },
+    {
+      "symbol": "HD",
+      "qty": 28,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612151145-ADBE-sell",
+      "id": "2e54dec9-cef5-4beb-8a46-a12473357b84",
+      "symbol": "ADBE",
+      "qty": 47,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151145-NVDA-sell",
+      "id": "d6063042-7565-4604-8aff-d72424853dca",
+      "symbol": "NVDA",
+      "qty": 77,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151145-CVX-buy",
+      "id": "8ee5a179-6d10-44ee-be8f-d8924d0199e7",
+      "symbol": "CVX",
+      "qty": 48,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151145-HD-buy",
+      "id": "f489969e-b38d-49bc-9e20-afa7b3d3b224",
+      "symbol": "HD",
+      "qty": 28,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0425,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-15 11:45:00-05:00",
+  "hold_day": false,
+  "equity": 96342.44,
+  "targets": {
+    "MSFT": 0.1,
+    "AMZN": 0.1,
+    "GOOGL": 0.1,
+    "CVX": 0.1,
+    "HD": 0.1
+  },
+  "prices": {
+    "MSFT": 425.195,
+    "NVDA": 122.14,
+    "AMZN": 254.5,
+    "GOOGL": 266.165,
+    "CVX": 193.09,
+    "HD": 332.745,
+    "ADBE": 200.28
+  }
+}

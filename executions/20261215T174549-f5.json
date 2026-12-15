@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-12-15T17:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "CVX",
+      "qty": 1,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612151230-CVX-sell",
+      "id": "c664e127-8d11-41ab-a367-eefaad2c5a22",
+      "symbol": "CVX",
+      "qty": 1,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0439,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-15 12:30:00-05:00",
+  "hold_day": false,
+  "equity": 96193.85,
+  "targets": {
+    "MSFT": 0.1,
+    "AMZN": 0.1,
+    "GOOGL": 0.1,
+    "CVX": 0.1,
+    "HD": 0.1
+  },
+  "prices": {
+    "MSFT": 423.565,
+    "AMZN": 253.93,
+    "GOOGL": 265.05,
+    "CVX": 192.6,
+    "HD": 331.87
+  }
+}

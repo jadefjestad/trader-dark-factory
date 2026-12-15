@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-15T20:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AMZN",
+      "qty": 37,
+      "side": "sell"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 49,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "symbol": "HD",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 22,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612151545-AMZN-sell",
+      "id": "cf732fa2-c4e3-4efa-b046-82da6c834fab",
+      "symbol": "AMZN",
+      "qty": 37,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151545-CVX-sell",
+      "id": "bdb4633a-437e-4769-884c-d86c4ed3bcd1",
+      "symbol": "CVX",
+      "qty": 49,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151545-GOOGL-sell",
+      "id": "80de9a3e-f296-4e48-bf17-43d9575ba7ce",
+      "symbol": "GOOGL",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151545-HD-sell",
+      "id": "d2fc5e89-82d8-4da5-b391-a976af123bcf",
+      "symbol": "HD",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151545-MSFT-sell",
+      "id": "33a0d615-3c92-43e9-972b-ad24d39a7e92",
+      "symbol": "MSFT",
+      "qty": 22,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0455,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96039.34,
+  "targets": {},
+  "prices": {
+    "MSFT": 423.16,
+    "AMZN": 252.195,
+    "GOOGL": 263.47,
+    "CVX": 191.56,
+    "HD": 332.41
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "started_at": "2026-12-15T20:45:50+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "symbol": "BAC",
+      "qty": 213,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 32,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612151545-AVGO-sell",
+      "id": "9ab5aa51-e0ce-4315-b890-792e87cd26e4",
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612151545-BAC-sell",
+      "id": "32458403-adf0-4dca-b764-904c3eefe95e",
+      "symbol": "BAC",
+      "qty": 213,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612151545-JPM-sell",
+      "id": "73f90b71-7867-4a34-82a9-9337ae8d9e95",
+      "symbol": "JPM",
+      "qty": 32,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0369,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96419.86,
+  "targets": {},
+  "prices": {
+    "AVGO": 355.95,
+    "JPM": 292.84,
+    "BAC": 44.43
+  }
+}
