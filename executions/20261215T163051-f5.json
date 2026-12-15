@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-12-15T16:30:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 22,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612151115-AVGO-sell",
+      "id": "c5e63fd2-319c-4950-af0a-5be69c088a7d",
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151115-MSFT-buy",
+      "id": "e464dc5b-2015-474b-a0c6-8a5e81c4283a",
+      "symbol": "MSFT",
+      "qty": 22,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.043,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-15 11:15:00-05:00",
+  "hold_day": false,
+  "equity": 96291.04,
+  "targets": {
+    "MSFT": 0.1,
+    "NVDA": 0.1,
+    "AMZN": 0.1,
+    "GOOGL": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "MSFT": 427.27,
+    "NVDA": 121.54,
+    "AMZN": 254.915,
+    "GOOGL": 266.365,
+    "AVGO": 354.28,
+    "ADBE": 198.53
+  }
+}

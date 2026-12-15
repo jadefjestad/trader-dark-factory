@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-15T15:15:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AMZN",
+      "qty": 37,
+      "side": "buy"
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "buy"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 78,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612151000-AMZN-buy",
+      "id": "56dc8457-8472-4fcc-939a-575338500470",
+      "symbol": "AMZN",
+      "qty": 37,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151000-AVGO-buy",
+      "id": "aa28e274-463c-4996-b989-8d222ddd35b8",
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151000-GOOGL-buy",
+      "id": "f2593deb-6f81-4bff-b5d5-cecfd940f002",
+      "symbol": "GOOGL",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151000-META-buy",
+      "id": "d3beb294-1c59-4249-8856-0b83d05145c0",
+      "symbol": "META",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151000-NVDA-buy",
+      "id": "41b80d39-8e6c-4440-a421-7a94042390ba",
+      "symbol": "NVDA",
+      "qty": 78,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0463,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-15 10:00:00-05:00",
+  "hold_day": false,
+  "equity": 95955.18,
+  "targets": {
+    "NVDA": 0.1,
+    "AMZN": 0.1,
+    "GOOGL": 0.1,
+    "META": 0.1,
+    "AVGO": 0.1
+  },
+  "prices": {
+    "NVDA": 120.095,
+    "AMZN": 253.86,
+    "GOOGL": 265.99,
+    "META": 665.17,
+    "AVGO": 351.12
+  }
+}

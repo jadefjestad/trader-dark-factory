@@ -1,0 +1,72 @@
+{
+  "started_at": "2026-12-15T15:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "symbol": "ADBE",
+      "qty": 47,
+      "side": "buy"
+    },
+    {
+      "symbol": "AMZN",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612151030-META-sell",
+      "id": "8e84c138-2193-47f8-9e69-2224a58218d7",
+      "symbol": "META",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151030-ADBE-buy",
+      "id": "f8cde17e-f401-4b20-926d-795d6ea4f0de",
+      "symbol": "ADBE",
+      "qty": 47,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612151030-AMZN-buy",
+      "id": "bb675a9c-c3e8-4bad-aeb9-c14ed25a3099",
+      "symbol": "AMZN",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0446,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-15 10:30:00-05:00",
+  "hold_day": false,
+  "equity": 96132.15,
+  "targets": {
+    "NVDA": 0.1,
+    "AMZN": 0.1,
+    "GOOGL": 0.1,
+    "AVGO": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "NVDA": 120.875,
+    "AMZN": 254.605,
+    "GOOGL": 266.2,
+    "META": 670.26,
+    "AVGO": 352.18,
+    "ADBE": 197.86
+  }
+}

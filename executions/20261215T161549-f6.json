@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-15T16:15:48+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "buy"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "HD",
+      "qty": 28,
+      "side": "buy"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 22,
+      "side": "buy"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 77,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612151100-AVGO-buy",
+      "id": "dfe8872b-a0fe-4f14-9d72-2393623ffbd3",
+      "symbol": "AVGO",
+      "qty": 26,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612151100-GOOGL-buy",
+      "id": "a57b16f6-e89f-485a-a6f5-cea82f8cc8ca",
+      "symbol": "GOOGL",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612151100-HD-buy",
+      "id": "f7cd640d-a241-4811-be98-980e028fb6db",
+      "symbol": "HD",
+      "qty": 28,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612151100-MSFT-buy",
+      "id": "93c19aba-3d5b-487f-8fe9-1cca75ce29b9",
+      "symbol": "MSFT",
+      "qty": 22,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612151100-NVDA-buy",
+      "id": "dffe27a0-72f1-4c99-8ba4-8d643e2561c5",
+      "symbol": "NVDA",
+      "qty": 77,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0439,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-15 11:00:00-05:00",
+  "hold_day": false,
+  "equity": 96423.75,
+  "targets": {
+    "MSFT": 0.1,
+    "NVDA": 0.1,
+    "GOOGL": 0.1,
+    "AVGO": 0.1,
+    "HD": 0.1
+  },
+  "prices": {
+    "MSFT": 428.155,
+    "NVDA": 121.47,
+    "GOOGL": 265.93,
+    "AVGO": 353.11,
+    "HD": 334.62
+  }
+}
