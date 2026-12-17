@@ -1,0 +1,122 @@
+{
+  "started_at": "2026-12-17T19:15:52+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 7 orders",
+  "orders": [
+    {
+      "symbol": "COST",
+      "qty": 9,
+      "side": "sell"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 47,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "buy"
+    },
+    {
+      "symbol": "META",
+      "qty": 13,
+      "side": "buy"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "symbol": "V",
+      "qty": 22,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612171400-COST-sell",
+      "id": "90cfe079-0e2e-4d6b-8382-d38f02edef18",
+      "symbol": "COST",
+      "qty": 9,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171400-CVX-sell",
+      "id": "251c8d98-2cef-4a6d-b773-e8c4199555b6",
+      "symbol": "CVX",
+      "qty": 47,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171400-GOOGL-sell",
+      "id": "b5d02cdf-5c95-47a3-9c72-199724933351",
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171400-ADBE-buy",
+      "id": "1d662e32-874f-41bd-8530-5708607b10b1",
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171400-META-buy",
+      "id": "1c16111d-8886-47ca-8035-7f120f185d32",
+      "symbol": "META",
+      "qty": 13,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171400-MRK-buy",
+      "id": "2369e649-247a-4f31-997f-64078ca8e317",
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171400-V-buy",
+      "id": "20f61419-3cc3-4bf9-8764-9c6ba90005d2",
+      "symbol": "V",
+      "qty": 22,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0476,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-17 14:00:00-05:00",
+  "hold_day": false,
+  "equity": 96051.38,
+  "targets": {
+    "META": 0.1,
+    "V": 0.1,
+    "UNH": 0.1,
+    "MRK": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "GOOGL": 279.745,
+    "META": 706.33,
+    "V": 421.66,
+    "UNH": 345.33,
+    "MRK": 137.04,
+    "CVX": 196.87,
+    "COST": 1016.98,
+    "ADBE": 201.8
+  }
+}

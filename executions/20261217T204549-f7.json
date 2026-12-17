@@ -1,0 +1,51 @@
+{
+  "started_at": "2026-12-17T20:45:48+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "META",
+      "qty": 13,
+      "side": "sell"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 67,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612171545-META-sell",
+      "id": "47c426f2-0abd-4093-9d0b-bb0d6ae3cd9b",
+      "symbol": "META",
+      "qty": 13,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612171545-MRK-sell",
+      "id": "e2d1a674-931b-4baa-bc89-561eb6ae5ab1",
+      "symbol": "MRK",
+      "qty": 67,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0481,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 95443.49,
+  "targets": {},
+  "prices": {
+    "META": 704.13,
+    "MRK": 137.905
+  }
+}

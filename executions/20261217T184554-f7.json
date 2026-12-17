@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-12-17T18:45:53+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "XOM",
+      "qty": 62,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612171330-XOM-buy",
+      "id": "919beeb1-afde-445e-aea4-90fa41d011bb",
+      "symbol": "XOM",
+      "qty": 62,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0497,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-17 13:30:00-05:00",
+  "hold_day": false,
+  "equity": 95290.99,
+  "targets": {
+    "XOM": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "XOM": 149.435,
+    "CSCO": 124.925
+  }
+}

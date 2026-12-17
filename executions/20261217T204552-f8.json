@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-17T20:45:49+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 75,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 31,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612171545-CSCO-sell",
+      "id": "ab15a911-3e1a-4d2a-af9c-436f8d014b3d",
+      "symbol": "CSCO",
+      "qty": 75,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612171545-GOOGL-sell",
+      "id": "d4352028-f805-449f-a1cc-0b62d184e241",
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612171545-JPM-sell",
+      "id": "973e9c2d-0b38-4ed6-9844-cbafe7fc0af0",
+      "symbol": "JPM",
+      "qty": 31,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612171545-NVDA-sell",
+      "id": "27db25ae-20aa-4458-86c3-8a23bc2fa480",
+      "symbol": "NVDA",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612171545-UNH-sell",
+      "id": "37cd0999-4939-42a4-875c-0ac56dd78fbc",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0368,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96428.58,
+  "targets": {},
+  "prices": {
+    "NVDA": 137.88,
+    "GOOGL": 279.39,
+    "JPM": 300.205,
+    "UNH": 347.25,
+    "CSCO": 125.015
+  }
+}

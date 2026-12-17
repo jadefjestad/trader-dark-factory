@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-12-17T19:45:53+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "MA",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 68,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612171430-MA-sell",
+      "id": "f1049e74-4674-4e6a-8211-3ba591f88c65",
+      "symbol": "MA",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612171430-MRK-buy",
+      "id": "6cc8ef2d-3359-4ce3-8a4e-a9850b40e634",
+      "symbol": "MRK",
+      "qty": 68,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0488,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-17 14:30:00-05:00",
+  "hold_day": false,
+  "equity": 95381.1,
+  "targets": {
+    "META": 0.1,
+    "V": 0.1,
+    "MRK": 0.1,
+    "XOM": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "META": 705.34,
+    "V": 422.99,
+    "MA": 646.22,
+    "MRK": 136.95,
+    "XOM": 150.04,
+    "ADBE": 201.93
+  }
+}

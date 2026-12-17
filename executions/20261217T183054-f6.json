@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-17T18:30:51+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "COST",
+      "qty": 9,
+      "side": "buy"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 47,
+      "side": "buy"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "buy"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 67,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612171315-COST-buy",
+      "id": "d6ddea58-5059-4b0f-a572-9606f588f3c1",
+      "symbol": "COST",
+      "qty": 9,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171315-CVX-buy",
+      "id": "98632061-99cf-4488-b767-892267a7afd0",
+      "symbol": "CVX",
+      "qty": 47,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171315-GOOGL-buy",
+      "id": "4fea384a-4395-45d0-9594-c7dec746ff53",
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171315-MRK-buy",
+      "id": "31c79fc8-bf3f-473c-a35b-e3a17814b16f",
+      "symbol": "MRK",
+      "qty": 67,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612171315-UNH-buy",
+      "id": "25262fc4-7f14-4643-82f8-972f8c982b27",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0467,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-17 13:15:00-05:00",
+  "hold_day": true,
+  "equity": 96138.92,
+  "targets": {
+    "GOOGL": 0.1,
+    "UNH": 0.1,
+    "MRK": 0.1,
+    "CVX": 0.1,
+    "COST": 0.1
+  },
+  "prices": {
+    "GOOGL": 278.8,
+    "UNH": 346.84,
+    "MRK": 138.61,
+    "CVX": 196.48,
+    "COST": 1016.565
+  }
+}
