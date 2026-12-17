@@ -1,0 +1,87 @@
+{
+  "started_at": "2026-12-17T19:30:30+00:00",
+  "fund": 4,
+  "fund_name": "\ud83d\udef9 Marty McBuy",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f4-20261217-50138663491-1-CSCO-sell",
+      "id": "f6ec526b-2d4e-4156-8eb7-20be9029e016",
+      "symbol": "CSCO",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0404,
+  "strategy": {
+    "name": "vol_target_momentum_10",
+    "ref": "strategies/candidates/vol_target_momentum_10.py",
+    "experiment_id": "pr19-6b2e162-vol_target_momentum_10-r37182506562-1"
+  },
+  "signal_bar": "2026-12-16",
+  "hold_day": true,
+  "equity": 99914.21,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.08799445615220144,
+    "MSFT": 0.0,
+    "NVDA": 0.0,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.0,
+    "JPM": 0.0,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.08799445615220144,
+    "LLY": 0.0,
+    "JNJ": 0.08799445615220144,
+    "MRK": 0.08799445615220144,
+    "XOM": 0.08799445615220144,
+    "CVX": 0.08799445615220144,
+    "PG": 0.0,
+    "KO": 0.08799445615220144,
+    "PEP": 0.0,
+    "COST": 0.0,
+    "WMT": 0.0,
+    "HD": 0.0,
+    "BAC": 0.0,
+    "ADBE": 0.0,
+    "CSCO": 0.08799445615220144
+  },
+  "prices": {
+    "AAPL": 328.81,
+    "MSFT": 439.03,
+    "NVDA": 137.67,
+    "AMZN": 258.99,
+    "GOOGL": 279.625,
+    "META": 704.96,
+    "AVGO": 383.64,
+    "JPM": 300.43,
+    "V": 421.93,
+    "MA": 644.97,
+    "UNH": 345.39,
+    "LLY": 1322.81,
+    "JNJ": 251.52,
+    "MRK": 136.965,
+    "XOM": 149.96,
+    "CVX": 197.095,
+    "PG": 171.67,
+    "KO": 92.855,
+    "PEP": 136.3,
+    "COST": 1015.145,
+    "WMT": 119.27,
+    "HD": 327.53,
+    "BAC": 46.03,
+    "ADBE": 201.585,
+    "CSCO": 125.35
+  }
+}

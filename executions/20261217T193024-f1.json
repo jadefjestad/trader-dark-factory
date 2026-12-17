@@ -1,0 +1,92 @@
+{
+  "started_at": "2026-12-17T19:29:43+00:00",
+  "fund": 1,
+  "fund_name": "\ud83d\udc80 Darth Trader",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "NVDA",
+      "qty": 3,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f1-20261217-50138663491-1-NVDA-sell",
+      "id": "2911be9d-ea09-4fbb-bb20-ca3d2ab965d5",
+      "symbol": "NVDA",
+      "qty": 3,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0085,
+  "strategy": {
+    "name": "invvolresid_lcrankwt",
+    "ref": "strategies/candidates/invvolresid_lcrankwt.py",
+    "experiment_id": "pr443-0639324-invvolresid_lcrankwt-r41208445960-1"
+  },
+  "champion": {
+    "name": "invvolresid_lcrankwt",
+    "ref": "strategies/candidates/invvolresid_lcrankwt.py",
+    "experiment_id": "pr443-0639324-invvolresid_lcrankwt-r41208445960-1"
+  },
+  "signal_bar": "2026-12-16",
+  "hold_day": true,
+  "equity": 103014.24,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.0,
+    "MSFT": 0.007502266715377484,
+    "NVDA": 0.0,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.0,
+    "JPM": 0.007502266715377484,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.012984780689413543,
+    "LLY": 0.0,
+    "JNJ": 0.015251791423644261,
+    "MRK": 0.00651173275781149,
+    "XOM": 0.01451364650007042,
+    "CVX": 0.015263150331134012,
+    "PG": 0.0,
+    "KO": 0.010873898414377083,
+    "PEP": 0.0,
+    "COST": 0.0,
+    "WMT": 0.0,
+    "HD": 0.0,
+    "BAC": 0.007502266715377484,
+    "ADBE": 0.0,
+    "CSCO": 0.005043997998737539
+  },
+  "prices": {
+    "AAPL": 328.815,
+    "MSFT": 438.98,
+    "NVDA": 137.67,
+    "AMZN": 258.98,
+    "GOOGL": 279.595,
+    "META": 705.095,
+    "AVGO": 383.58,
+    "JPM": 300.43,
+    "V": 421.93,
+    "MA": 644.97,
+    "UNH": 345.39,
+    "LLY": 1322.81,
+    "JNJ": 251.555,
+    "MRK": 137.0,
+    "XOM": 149.98,
+    "CVX": 197.11,
+    "PG": 171.705,
+    "KO": 92.86,
+    "PEP": 136.3,
+    "COST": 1015.145,
+    "WMT": 119.27,
+    "HD": 327.53,
+    "BAC": 46.03,
+    "ADBE": 201.585,
+    "CSCO": 125.35
+  }
+}

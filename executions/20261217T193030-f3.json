@@ -1,0 +1,111 @@
+{
+  "started_at": "2026-12-17T19:30:27+00:00",
+  "fund": 3,
+  "fund_name": "\ud83d\udd96 Live Long and Profit",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 55,
+      "side": "sell"
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 36,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 90,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f3-20261217-50138663491-1-ADBE-sell",
+      "id": "a1c4c9b7-2ec4-4d5d-8690-b17b78163ca3",
+      "symbol": "ADBE",
+      "qty": 55,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f3-20261217-50138663491-1-AVGO-sell",
+      "id": "52ef56cb-8c10-4f37-b3a9-c8ade8f849c2",
+      "symbol": "AVGO",
+      "qty": 36,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f3-20261217-50138663491-1-PEP-buy",
+      "id": "be2cd7a7-9830-41aa-a873-72b0a0f7ce5f",
+      "symbol": "PEP",
+      "qty": 90,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0393,
+  "strategy": {
+    "name": "earnings_announcement_premium",
+    "ref": "strategies/candidates/earnings_announcement_premium.py",
+    "experiment_id": "pr87-6530167-earnings_announcement_premium-r37243169062-1"
+  },
+  "signal_bar": "2026-12-16",
+  "hold_day": true,
+  "equity": 100426.26,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.0,
+    "MSFT": 0.0,
+    "NVDA": 0.0,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.0,
+    "JPM": 0.0,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.0,
+    "LLY": 0.0,
+    "JNJ": 0.0,
+    "MRK": 0.0,
+    "XOM": 0.0,
+    "CVX": 0.0,
+    "PG": 0.0,
+    "KO": 0.0,
+    "PEP": 0.125,
+    "COST": 0.0,
+    "WMT": 0.0,
+    "HD": 0.0,
+    "BAC": 0.0,
+    "ADBE": 0.0,
+    "CSCO": 0.0
+  },
+  "prices": {
+    "AAPL": 328.81,
+    "MSFT": 439.03,
+    "NVDA": 137.67,
+    "AMZN": 258.99,
+    "GOOGL": 279.625,
+    "META": 705.215,
+    "AVGO": 383.61,
+    "JPM": 300.43,
+    "V": 421.93,
+    "MA": 644.97,
+    "UNH": 345.39,
+    "LLY": 1322.81,
+    "JNJ": 251.52,
+    "MRK": 136.965,
+    "XOM": 149.98,
+    "CVX": 197.095,
+    "PG": 171.68,
+    "KO": 92.855,
+    "PEP": 136.3,
+    "COST": 1015.145,
+    "WMT": 119.27,
+    "HD": 327.53,
+    "BAC": 46.03,
+    "ADBE": 201.585,
+    "CSCO": 125.35
+  }
+}
