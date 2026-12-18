@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-18T18:15:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AAPL",
+      "qty": 28,
+      "side": "buy"
+    },
+    {
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "buy"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 67,
+      "side": "buy"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 77,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612181300-AAPL-buy",
+      "id": "4579d8b7-bf49-4d75-a520-1193d03beea8",
+      "symbol": "AAPL",
+      "qty": 28,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181300-AMZN-buy",
+      "id": "6cb70780-54a9-42c4-8d4c-cf4bf6c7ecc0",
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181300-CSCO-buy",
+      "id": "a2ac3ec2-529d-4c93-b12e-700a66a88a12",
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181300-NVDA-buy",
+      "id": "bf687879-ae04-4dab-a33b-5be89cd1b5fd",
+      "symbol": "NVDA",
+      "qty": 67,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181300-WMT-buy",
+      "id": "9c33438d-6a12-4936-beac-60f07a3ea0da",
+      "symbol": "WMT",
+      "qty": 77,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0369,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-18 13:00:00-05:00",
+  "hold_day": false,
+  "equity": 96417.4,
+  "targets": {
+    "AAPL": 0.1,
+    "NVDA": 0.1,
+    "AMZN": 0.1,
+    "WMT": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "AAPL": 337.19,
+    "NVDA": 139.08,
+    "AMZN": 265.835,
+    "WMT": 121.815,
+    "CSCO": 130.57
+  }
+}

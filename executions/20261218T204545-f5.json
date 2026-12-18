@@ -1,0 +1,38 @@
+{
+  "started_at": "2026-12-18T20:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 1 orders",
+  "orders": [
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612181545-UNH-sell",
+      "id": "536a1a3d-3681-498b-ab95-3c48e76d3c6e",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.045,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96088.54,
+  "targets": {},
+  "prices": {
+    "UNH": 346.75
+  }
+}

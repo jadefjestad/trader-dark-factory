@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-18T20:45:48+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AAPL",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 67,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612181545-AAPL-sell",
+      "id": "fd388869-c7d6-40ce-9620-b86fd04387f3",
+      "symbol": "AAPL",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181545-AMZN-sell",
+      "id": "9a3f693d-5399-4653-8bda-215166d5eca1",
+      "symbol": "AMZN",
+      "qty": 35,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181545-GOOGL-sell",
+      "id": "ff45bf9c-39a0-442f-8983-54b52b406fe7",
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181545-MSFT-sell",
+      "id": "a9b53a0b-ae7a-478b-a41b-45f0e7bef459",
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181545-NVDA-sell",
+      "id": "fe1bfd12-9ef5-4587-b01e-71b5fb297c3f",
+      "symbol": "NVDA",
+      "qty": 67,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0368,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96429.29,
+  "targets": {},
+  "prices": {
+    "AAPL": 337.315,
+    "MSFT": 453.15,
+    "NVDA": 139.88,
+    "AMZN": 265.15,
+    "GOOGL": 282.31
+  }
+}

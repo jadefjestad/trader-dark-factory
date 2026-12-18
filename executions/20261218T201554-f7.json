@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-12-18T20:15:51+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "META",
+      "qty": 13,
+      "side": "sell"
+    },
+    {
+      "symbol": "COST",
+      "qty": 9,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612181500-META-sell",
+      "id": "273b7b02-d2be-4795-9e12-4d868671ca1b",
+      "symbol": "META",
+      "qty": 13,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181500-COST-buy",
+      "id": "ed02ba01-cc18-419e-9929-abead50d90f2",
+      "symbol": "COST",
+      "qty": 9,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0476,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-18 15:00:00-05:00",
+  "hold_day": false,
+  "equity": 95500.59,
+  "targets": {
+    "JPM": 0.1,
+    "MA": 0.1,
+    "KO": 0.1,
+    "PEP": 0.1,
+    "COST": 0.1
+  },
+  "prices": {
+    "META": 714.135,
+    "JPM": 305.25,
+    "MA": 656.015,
+    "KO": 93.21,
+    "PEP": 138.98,
+    "COST": 1036.48
+  }
+}

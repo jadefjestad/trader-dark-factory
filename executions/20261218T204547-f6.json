@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-18T20:45:45+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "HD",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 67,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "sell"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 77,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612181545-HD-sell",
+      "id": "bad3b8bb-255f-4b80-b156-6424bf4a232b",
+      "symbol": "HD",
+      "qty": 28,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612181545-NVDA-sell",
+      "id": "db3b2b02-dfae-44d8-8674-10162a711484",
+      "symbol": "NVDA",
+      "qty": 67,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612181545-PEP-sell",
+      "id": "67ce33ed-7332-4a76-8273-a1653b1c3311",
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612181545-UNH-sell",
+      "id": "9d7f080b-f5d0-4f4f-bb10-72c6d30125f4",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612181545-WMT-sell",
+      "id": "d7299f3a-f366-4d9f-84fa-0113f770396d",
+      "symbol": "WMT",
+      "qty": 77,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0448,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96329.47,
+  "targets": {},
+  "prices": {
+    "NVDA": 139.88,
+    "UNH": 346.75,
+    "PEP": 139.17,
+    "WMT": 121.71,
+    "HD": 332.705
+  }
+}

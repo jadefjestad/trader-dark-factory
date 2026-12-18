@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-18T18:15:50+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "buy"
+    },
+    {
+      "symbol": "KO",
+      "qty": 99,
+      "side": "buy"
+    },
+    {
+      "symbol": "MA",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "buy"
+    },
+    {
+      "symbol": "PG",
+      "qty": 53,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612181300-ADBE-buy",
+      "id": "b0581c25-4143-4fdb-ab13-240af689ab22",
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181300-KO-buy",
+      "id": "6d54ca71-2ba5-4585-acc3-2b0bc7c6a9e6",
+      "symbol": "KO",
+      "qty": 99,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181300-MA-buy",
+      "id": "4ba85543-e842-4e85-9398-2c9b99e268a4",
+      "symbol": "MA",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181300-MSFT-buy",
+      "id": "3c27dfc0-04c2-4118-ba50-1745f52a93c6",
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181300-PG-buy",
+      "id": "1f23f499-7d8d-486a-83c3-2270c0b4b44f",
+      "symbol": "PG",
+      "qty": 53,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0482,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-18 13:00:00-05:00",
+  "hold_day": false,
+  "equity": 95438.66,
+  "targets": {
+    "MSFT": 0.1,
+    "MA": 0.1,
+    "PG": 0.1,
+    "KO": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "MSFT": 447.805,
+    "MA": 657.12,
+    "PG": 174.245,
+    "KO": 93.535,
+    "ADBE": 202.05
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-12-18T19:15:54+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 30,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612181400-MSFT-sell",
+      "id": "8ffe5262-04b9-4f03-a817-fc2ab86aaf47",
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181400-JPM-buy",
+      "id": "1a73beb3-f433-41d6-90cf-f9f6ee31e399",
+      "symbol": "JPM",
+      "qty": 30,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0473,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-18 14:00:00-05:00",
+  "hold_day": false,
+  "equity": 95530.01,
+  "targets": {
+    "JPM": 0.1,
+    "MA": 0.1,
+    "PG": 0.1,
+    "KO": 0.1,
+    "PEP": 0.1
+  },
+  "prices": {
+    "MSFT": 450.55,
+    "JPM": 304.88,
+    "MA": 656.82,
+    "PG": 174.07,
+    "KO": 93.355,
+    "PEP": 139.51
+  }
+}

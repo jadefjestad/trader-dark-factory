@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-18T20:45:47+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "COST",
+      "qty": 9,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 30,
+      "side": "sell"
+    },
+    {
+      "symbol": "KO",
+      "qty": 100,
+      "side": "sell"
+    },
+    {
+      "symbol": "MA",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612181545-COST-sell",
+      "id": "a2a39d88-687e-4eb6-bc49-7fda87f28d9c",
+      "symbol": "COST",
+      "qty": 9,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181545-JPM-sell",
+      "id": "5c6619e5-0a75-47d3-8073-b835835d4bdf",
+      "symbol": "JPM",
+      "qty": 30,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181545-KO-sell",
+      "id": "c3270ad0-9f47-4b8b-abf1-962b37c721c0",
+      "symbol": "KO",
+      "qty": 100,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181545-MA-sell",
+      "id": "341dce1e-f5dd-44c2-a567-4c00e89d90ab",
+      "symbol": "MA",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181545-PEP-sell",
+      "id": "6b462ebc-ff03-4816-8356-4b9c78133c5b",
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0476,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 95500.7,
+  "targets": {},
+  "prices": {
+    "JPM": 304.925,
+    "MA": 654.725,
+    "KO": 93.355,
+    "PEP": 139.16,
+    "COST": 1037.555
+  }
+}

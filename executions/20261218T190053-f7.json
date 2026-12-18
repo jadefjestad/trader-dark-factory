@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-12-18T19:00:50+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612181345-ADBE-sell",
+      "id": "5b27a527-3470-4ade-9322-fde3232417b4",
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612181345-PEP-buy",
+      "id": "50e3d30c-4a56-4700-9817-1f665cc75349",
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0472,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-18 13:45:00-05:00",
+  "hold_day": false,
+  "equity": 95541.3,
+  "targets": {
+    "MSFT": 0.1,
+    "MA": 0.1,
+    "PG": 0.1,
+    "KO": 0.1,
+    "PEP": 0.1
+  },
+  "prices": {
+    "MSFT": 449.54,
+    "MA": 657.04,
+    "PG": 174.24,
+    "KO": 93.48,
+    "PEP": 139.58,
+    "ADBE": 203.79
+  }
+}

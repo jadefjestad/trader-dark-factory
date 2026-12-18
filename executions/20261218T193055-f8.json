@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-12-18T19:30:53+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "symbol": "AAPL",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612181415-CSCO-sell",
+      "id": "bd0e3fce-1191-4b44-9ad0-e1cfbacde1fb",
+      "symbol": "CSCO",
+      "qty": 1,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612181415-AAPL-buy",
+      "id": "8f7055ed-3ae1-4183-8c68-4ded8df4648c",
+      "symbol": "AAPL",
+      "qty": 1,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0358,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-18 14:15:00-05:00",
+  "hold_day": false,
+  "equity": 96529.02,
+  "targets": {
+    "AAPL": 0.1,
+    "NVDA": 0.1,
+    "AMZN": 0.1,
+    "GOOGL": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "AAPL": 337.84,
+    "NVDA": 139.1,
+    "AMZN": 266.295,
+    "GOOGL": 283.07,
+    "CSCO": 131.495
+  }
+}
