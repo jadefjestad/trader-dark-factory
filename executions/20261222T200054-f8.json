@@ -1,0 +1,81 @@
+{
+  "started_at": "2026-12-22T20:00:52+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 4 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 24,
+      "side": "buy"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 32,
+      "side": "buy"
+    },
+    {
+      "symbol": "HD",
+      "qty": 28,
+      "side": "buy"
+    },
+    {
+      "symbol": "META",
+      "qty": 12,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612221445-AVGO-buy",
+      "id": "8bf9f8c2-6d10-4dcd-a5fd-8ecd50bd3201",
+      "symbol": "AVGO",
+      "qty": 24,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612221445-GOOGL-buy",
+      "id": "a7660eef-bc67-4552-8328-5263940b984d",
+      "symbol": "GOOGL",
+      "qty": 32,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612221445-HD-buy",
+      "id": "5db69f4a-4650-4299-8179-3f8e4d86dab0",
+      "symbol": "HD",
+      "qty": 28,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f8-202612221445-META-buy",
+      "id": "25f800ae-0794-4847-aa2e-51a4f927ff5a",
+      "symbol": "META",
+      "qty": 12,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0368,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "signal_bar": "2026-12-22 14:45:00-05:00",
+  "hold_day": false,
+  "equity": 96425.02,
+  "targets": {
+    "GOOGL": 0.1,
+    "META": 0.1,
+    "AVGO": 0.1,
+    "HD": 0.1
+  },
+  "prices": {
+    "GOOGL": 289.105,
+    "META": 732.22,
+    "AVGO": 387.73,
+    "HD": 329.845
+  }
+}

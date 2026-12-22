@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-22T20:00:49+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "buy"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 37,
+      "side": "buy"
+    },
+    {
+      "symbol": "MA",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 68,
+      "side": "buy"
+    },
+    {
+      "symbol": "V",
+      "qty": 21,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612221445-CSCO-buy",
+      "id": "7d2a697d-4873-4ba4-b563-193e64c21650",
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612221445-JNJ-buy",
+      "id": "1eecc6bc-4cfb-4333-875e-a3a2c31db44d",
+      "symbol": "JNJ",
+      "qty": 37,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612221445-MA-buy",
+      "id": "bdeb6c56-58c3-49f9-9cea-7fd76c616132",
+      "symbol": "MA",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612221445-PEP-buy",
+      "id": "fa4c02bb-3a55-49fa-935f-0cdc4693527b",
+      "symbol": "PEP",
+      "qty": 68,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612221445-V-buy",
+      "id": "bd416a48-f37c-4d52-9ad6-cf93e2532ff8",
+      "symbol": "V",
+      "qty": 21,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0449,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-22 14:45:00-05:00",
+  "hold_day": true,
+  "equity": 96318.47,
+  "targets": {
+    "V": 0.1,
+    "MA": 0.1,
+    "JNJ": 0.1,
+    "PEP": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "V": 437.39,
+    "MA": 667.76,
+    "JNJ": 254.63,
+    "PEP": 138.64,
+    "CSCO": 129.71
+  }
+}

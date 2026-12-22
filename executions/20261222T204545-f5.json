@@ -1,0 +1,77 @@
+{
+  "started_at": "2026-12-22T20:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 4 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "sell"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 36,
+      "side": "sell"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612221545-CSCO-sell",
+      "id": "c87bc6da-b49d-4432-9e70-88d04c03354a",
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612221545-JNJ-sell",
+      "id": "852574c1-09e1-4b0d-bbe5-e8a264205ce3",
+      "symbol": "JNJ",
+      "qty": 36,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612221545-MRK-sell",
+      "id": "19af76f4-b80e-446e-ad50-43693efdeacf",
+      "symbol": "MRK",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612221545-UNH-sell",
+      "id": "be959a52-0366-4fc0-b4c9-a497e62bca97",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0452,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96071.63,
+  "targets": {},
+  "prices": {
+    "UNH": 345.275,
+    "JNJ": 254.58,
+    "MRK": 136.48,
+    "CSCO": 130.095
+  }
+}

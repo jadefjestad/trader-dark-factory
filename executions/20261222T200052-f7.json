@@ -1,0 +1,67 @@
+{
+  "started_at": "2026-12-22T20:00:51+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "MA",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "symbol": "PG",
+      "qty": 53,
+      "side": "buy"
+    },
+    {
+      "symbol": "V",
+      "qty": 21,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612221445-MA-buy",
+      "id": "9770d335-ae4d-4071-8139-81c6212521a3",
+      "symbol": "MA",
+      "qty": 14,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612221445-PG-buy",
+      "id": "3f4681aa-c14f-478f-a7af-f1303bd73660",
+      "symbol": "PG",
+      "qty": 53,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612221445-V-buy",
+      "id": "259867ed-3c1d-426e-ab33-f8fb04b6d38d",
+      "symbol": "V",
+      "qty": 21,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0476,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-22 14:45:00-05:00",
+  "hold_day": false,
+  "equity": 95493.94,
+  "targets": {
+    "V": 0.1,
+    "MA": 0.1,
+    "PG": 0.1
+  },
+  "prices": {
+    "V": 437.39,
+    "MA": 667.76,
+    "PG": 174.19
+  }
+}

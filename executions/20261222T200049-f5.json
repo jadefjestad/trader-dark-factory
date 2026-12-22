@@ -1,0 +1,81 @@
+{
+  "started_at": "2026-12-22T20:00:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 4 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "buy"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 36,
+      "side": "buy"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 68,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612221445-CSCO-buy",
+      "id": "a3c5d0e6-3bec-4367-a4a4-7c644b414e93",
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612221445-JNJ-buy",
+      "id": "6fa2a20b-5c4c-464d-899a-91f843e23d03",
+      "symbol": "JNJ",
+      "qty": 36,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612221445-MRK-buy",
+      "id": "14563cdf-8169-4f1f-8b7d-44682d9c4ebf",
+      "symbol": "MRK",
+      "qty": 68,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612221445-UNH-buy",
+      "id": "12347db6-7a8a-4f61-b3b7-8a69c93f56d6",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.045,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-22 14:45:00-05:00",
+  "hold_day": false,
+  "equity": 96085.96,
+  "targets": {
+    "UNH": 0.1,
+    "JNJ": 0.1,
+    "MRK": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "UNH": 345.34,
+    "JNJ": 254.63,
+    "MRK": 136.86,
+    "CSCO": 129.71
+  }
+}

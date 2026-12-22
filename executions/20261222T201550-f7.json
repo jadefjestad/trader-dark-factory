@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-12-22T20:15:49+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "LLY",
+      "qty": 7,
+      "side": "buy"
+    },
+    {
+      "symbol": "META",
+      "qty": 12,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612221500-LLY-buy",
+      "id": "65736c5e-edc9-4ec6-8b98-16040a861701",
+      "symbol": "LLY",
+      "qty": 7,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612221500-META-buy",
+      "id": "ddb2cd2c-5cf0-49f1-906c-7cfe54e95be6",
+      "symbol": "META",
+      "qty": 12,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0475,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-22 15:00:00-05:00",
+  "hold_day": false,
+  "equity": 95512.54,
+  "targets": {
+    "META": 0.1,
+    "V": 0.1,
+    "MA": 0.1,
+    "LLY": 0.1,
+    "PG": 0.1
+  },
+  "prices": {
+    "META": 731.44,
+    "V": 437.66,
+    "MA": 668.09,
+    "LLY": 1321.255,
+    "PG": 174.32
+  }
+}

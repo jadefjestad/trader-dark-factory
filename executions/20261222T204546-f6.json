@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-22T20:45:45+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "sell"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 37,
+      "side": "sell"
+    },
+    {
+      "symbol": "MA",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "symbol": "V",
+      "qty": 21,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612221545-CSCO-sell",
+      "id": "5be502ea-70d8-4f04-b872-98f55ea3dcba",
+      "symbol": "CSCO",
+      "qty": 72,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612221545-JNJ-sell",
+      "id": "733a75cb-c047-4cf4-9b7e-c73aeb18eda2",
+      "symbol": "JNJ",
+      "qty": 37,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612221545-MA-sell",
+      "id": "ba02ce24-8c9b-4915-8e6e-d76978d05074",
+      "symbol": "MA",
+      "qty": 14,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612221545-PEP-sell",
+      "id": "c8e1addc-be4c-4f89-a654-2aa96510351a",
+      "symbol": "PEP",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612221545-V-sell",
+      "id": "3f2a05be-138c-4047-8805-fb7eff2f3788",
+      "symbol": "V",
+      "qty": 21,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0441,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96404.78,
+  "targets": {},
+  "prices": {
+    "V": 438.34,
+    "MA": 669.76,
+    "JNJ": 254.58,
+    "PEP": 139.0,
+    "CSCO": 130.095
+  }
+}
