@@ -1,0 +1,231 @@
+{
+  "started_at": "2026-12-22T20:40:09+00:00",
+  "fund": 2,
+  "fund_name": "\u2b1b The Empire Strikes Black",
+  "dry_run": false,
+  "status": "submitted 13 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 43,
+      "side": "sell"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "symbol": "KO",
+      "qty": 6,
+      "side": "sell"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "symbol": "XOM",
+      "qty": 3,
+      "side": "sell"
+    },
+    {
+      "symbol": "BAC",
+      "qty": 132,
+      "side": "buy"
+    },
+    {
+      "symbol": "COST",
+      "qty": 3,
+      "side": "buy"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 23,
+      "side": "buy"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 20,
+      "side": "buy"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 2,
+      "side": "buy"
+    },
+    {
+      "symbol": "PG",
+      "qty": 21,
+      "side": "buy"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 5,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-CSCO-sell",
+      "id": "e93da8b9-944b-4b4d-ba4f-09f522053043",
+      "symbol": "CSCO",
+      "qty": 43,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-CVX-sell",
+      "id": "23fe9ab9-8ad4-4286-893b-6ec5ab6601fa",
+      "symbol": "CVX",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-KO-sell",
+      "id": "a3862955-f746-47e6-a87b-3f9c476801d0",
+      "symbol": "KO",
+      "qty": 6,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-MRK-sell",
+      "id": "7a33a7c7-84e9-46d8-b1a5-62da5cc61864",
+      "symbol": "MRK",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-WMT-sell",
+      "id": "906bd96e-28d4-4ceb-9455-fdd7e28080c5",
+      "symbol": "WMT",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-XOM-sell",
+      "id": "729d5f66-eebf-494f-8420-9dd9fc36e214",
+      "symbol": "XOM",
+      "qty": 3,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-BAC-buy",
+      "id": "70cf12bd-4926-4cfb-8c8e-de868ce81049",
+      "symbol": "BAC",
+      "qty": 132,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-COST-buy",
+      "id": "a73b2818-0e68-4f08-b296-e78e598d85b1",
+      "symbol": "COST",
+      "qty": 3,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-JNJ-buy",
+      "id": "a639b04b-b741-4d04-89a6-34a25675d20b",
+      "symbol": "JNJ",
+      "qty": 23,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-JPM-buy",
+      "id": "a5b0612f-7963-4a97-9018-e038af891e87",
+      "symbol": "JPM",
+      "qty": 20,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-LLY-buy",
+      "id": "d6046631-3e44-4010-8590-bf15feba63d0",
+      "symbol": "LLY",
+      "qty": 2,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-PG-buy",
+      "id": "268e686e-7a28-4f54-9a5e-cc684adad3db",
+      "symbol": "PG",
+      "qty": 21,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f2-20261222-51164138996-1-UNH-buy",
+      "id": "6ea16567-b286-4f7c-bec6-15922c068845",
+      "symbol": "UNH",
+      "qty": 5,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0273,
+  "strategy": {
+    "name": "residual_momentum_announcement_blend",
+    "ref": "strategies/candidates/residual_momentum_announcement_blend.py",
+    "experiment_id": "pr90-8040a1f-residual_momentum_announcement_blend-r37243483853-1"
+  },
+  "signal_bar": "2026-12-21",
+  "hold_day": false,
+  "equity": 100774.3,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.0,
+    "MSFT": 0.0,
+    "NVDA": 0.0,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.0,
+    "JPM": 0.0625,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.0625,
+    "LLY": 0.037450158010755866,
+    "JNJ": 0.09995015801075587,
+    "MRK": 0.037450158010755866,
+    "XOM": 0.037450158010755866,
+    "CVX": 0.037450158010755866,
+    "PG": 0.037450158010755866,
+    "KO": 0.037450158010755866,
+    "PEP": 0.0625,
+    "COST": 0.037450158010755866,
+    "WMT": 0.0,
+    "HD": 0.0,
+    "BAC": 0.0625,
+    "ADBE": 0.0,
+    "CSCO": 0.0
+  },
+  "prices": {
+    "AAPL": 341.985,
+    "MSFT": 457.56,
+    "NVDA": 134.825,
+    "AMZN": 272.375,
+    "GOOGL": 289.805,
+    "META": 731.63,
+    "AVGO": 388.375,
+    "JPM": 307.3,
+    "V": 438.175,
+    "MA": 669.49,
+    "UNH": 345.42,
+    "LLY": 1321.07,
+    "JNJ": 254.545,
+    "MRK": 136.56,
+    "XOM": 158.925,
+    "CVX": 208.355,
+    "PG": 174.285,
+    "KO": 93.275,
+    "PEP": 138.98,
+    "COST": 1047.37,
+    "WMT": 122.665,
+    "HD": 330.78,
+    "BAC": 46.485,
+    "ADBE": 205.56,
+    "CSCO": 129.935
+  }
+}

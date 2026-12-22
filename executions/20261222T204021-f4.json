@@ -1,0 +1,195 @@
+{
+  "started_at": "2026-12-22T20:40:18+00:00",
+  "fund": 4,
+  "fund_name": "\ud83d\udef9 Marty McBuy",
+  "dry_run": false,
+  "status": "submitted 10 orders",
+  "orders": [
+    {
+      "symbol": "AAPL",
+      "qty": 7,
+      "side": "sell"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 7,
+      "side": "sell"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 9,
+      "side": "sell"
+    },
+    {
+      "symbol": "KO",
+      "qty": 7,
+      "side": "sell"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 15,
+      "side": "sell"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 25,
+      "side": "sell"
+    },
+    {
+      "symbol": "XOM",
+      "qty": 8,
+      "side": "sell"
+    },
+    {
+      "symbol": "COST",
+      "qty": 7,
+      "side": "buy"
+    },
+    {
+      "symbol": "LLY",
+      "qty": 5,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-AAPL-sell",
+      "id": "6840ffda-30fc-49fa-895d-b6b2afd78600",
+      "symbol": "AAPL",
+      "qty": 7,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-CSCO-sell",
+      "id": "ee51769f-86b4-4608-82df-dfd6e5ea2d07",
+      "symbol": "CSCO",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-CVX-sell",
+      "id": "652d4831-5402-47ea-be92-fd0867d2c5dc",
+      "symbol": "CVX",
+      "qty": 7,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-JNJ-sell",
+      "id": "ed38e804-0131-42a6-ab7e-8bfc9ab23c0f",
+      "symbol": "JNJ",
+      "qty": 9,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-KO-sell",
+      "id": "9af3dfc7-b76c-4686-8f35-0a7728c4190b",
+      "symbol": "KO",
+      "qty": 7,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-MRK-sell",
+      "id": "cddafdac-a08c-4054-bc8c-a5029e1b5ae4",
+      "symbol": "MRK",
+      "qty": 15,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-UNH-sell",
+      "id": "b3edac7b-3d3b-4c19-bce9-f2a15968ee9d",
+      "symbol": "UNH",
+      "qty": 25,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-XOM-sell",
+      "id": "d64ca446-c5c1-4fa6-9fc2-6597afd60902",
+      "symbol": "XOM",
+      "qty": 8,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-COST-buy",
+      "id": "c3da8438-ea23-43a8-b6a4-3682a1345e18",
+      "symbol": "COST",
+      "qty": 7,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f4-20261222-51164138996-1-LLY-buy",
+      "id": "3e9e50f7-b074-41ef-b13c-f26becd6bc1f",
+      "symbol": "LLY",
+      "qty": 5,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0233,
+  "strategy": {
+    "name": "vol_target_momentum_10",
+    "ref": "strategies/candidates/vol_target_momentum_10.py",
+    "experiment_id": "pr19-6b2e162-vol_target_momentum_10-r37182506562-1"
+  },
+  "signal_bar": "2026-12-21",
+  "hold_day": false,
+  "equity": 101695.75,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.07630450686130992,
+    "MSFT": 0.0,
+    "NVDA": 0.0,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.0,
+    "JPM": 0.0,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.0,
+    "LLY": 0.07630450686130992,
+    "JNJ": 0.07630450686130992,
+    "MRK": 0.07630450686130992,
+    "XOM": 0.07630450686130992,
+    "CVX": 0.07630450686130992,
+    "PG": 0.0,
+    "KO": 0.07630450686130992,
+    "PEP": 0.0,
+    "COST": 0.07630450686130992,
+    "WMT": 0.0,
+    "HD": 0.0,
+    "BAC": 0.0,
+    "ADBE": 0.0,
+    "CSCO": 0.0
+  },
+  "prices": {
+    "AAPL": 342.0,
+    "MSFT": 457.53,
+    "NVDA": 134.815,
+    "AMZN": 272.365,
+    "GOOGL": 289.79,
+    "META": 731.63,
+    "AVGO": 388.585,
+    "JPM": 307.3,
+    "V": 438.175,
+    "MA": 669.41,
+    "UNH": 345.42,
+    "LLY": 1321.07,
+    "JNJ": 254.545,
+    "MRK": 136.57,
+    "XOM": 158.935,
+    "CVX": 208.355,
+    "PG": 174.275,
+    "KO": 93.28,
+    "PEP": 138.98,
+    "COST": 1047.34,
+    "WMT": 122.67,
+    "HD": 330.805,
+    "BAC": 46.485,
+    "ADBE": 205.56,
+    "CSCO": 129.935
+  }
+}

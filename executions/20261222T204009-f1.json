@@ -1,0 +1,236 @@
+{
+  "started_at": "2026-12-22T20:39:16+00:00",
+  "fund": 1,
+  "fund_name": "\ud83d\udc80 Darth Trader",
+  "dry_run": false,
+  "status": "submitted 13 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 5,
+      "side": "sell"
+    },
+    {
+      "symbol": "CVX",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "symbol": "XOM",
+      "qty": 3,
+      "side": "sell"
+    },
+    {
+      "symbol": "AAPL",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "symbol": "ADBE",
+      "qty": 3,
+      "side": "buy"
+    },
+    {
+      "symbol": "BAC",
+      "qty": 5,
+      "side": "buy"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 3,
+      "side": "buy"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "symbol": "KO",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "symbol": "PG",
+      "qty": 5,
+      "side": "buy"
+    },
+    {
+      "symbol": "WMT",
+      "qty": 5,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-CSCO-sell",
+      "id": "e8f58f0a-8e1b-45a4-8ef2-5a498c028f63",
+      "symbol": "CSCO",
+      "qty": 5,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-CVX-sell",
+      "id": "cbe3a6bb-983d-4a76-8db0-5847729cb67b",
+      "symbol": "CVX",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-UNH-sell",
+      "id": "adda4d69-e1a4-4bd4-921a-34e9179148d6",
+      "symbol": "UNH",
+      "qty": 2,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-XOM-sell",
+      "id": "93a4cd94-fe71-41a2-96b4-39500cea95c7",
+      "symbol": "XOM",
+      "qty": 3,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-AAPL-buy",
+      "id": "33a60d3c-8d53-401e-a616-721978707896",
+      "symbol": "AAPL",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-ADBE-buy",
+      "id": "16d5ed95-0dcf-4210-805b-d595629ee88e",
+      "symbol": "ADBE",
+      "qty": 3,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-BAC-buy",
+      "id": "e3f9eed4-f888-41f0-833f-75ef6b4efca9",
+      "symbol": "BAC",
+      "qty": 5,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-JNJ-buy",
+      "id": "4daf02f5-c68b-4cc5-af83-355e6991e8d8",
+      "symbol": "JNJ",
+      "qty": 3,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-JPM-buy",
+      "id": "5854cfdf-d71e-4aee-b904-20471d71853e",
+      "symbol": "JPM",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-KO-buy",
+      "id": "8a2040d0-85f1-4172-b794-efb5f32d43f7",
+      "symbol": "KO",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-MRK-buy",
+      "id": "36c2f244-0b72-48d6-89eb-23c0d8c9ab40",
+      "symbol": "MRK",
+      "qty": 1,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-PG-buy",
+      "id": "dd83e89a-515d-404c-93e0-74a2671555eb",
+      "symbol": "PG",
+      "qty": 5,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f1-20261222-51164138996-1-WMT-buy",
+      "id": "e92d9bbe-b4fb-4ad8-86c9-b5e636008242",
+      "symbol": "WMT",
+      "qty": 5,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0068,
+  "strategy": {
+    "name": "invvolresid_lcrankwt",
+    "ref": "strategies/candidates/invvolresid_lcrankwt.py",
+    "experiment_id": "pr443-0639324-invvolresid_lcrankwt-r41208445960-1"
+  },
+  "champion": {
+    "name": "invvolresid_lcrankwt",
+    "ref": "strategies/candidates/invvolresid_lcrankwt.py",
+    "experiment_id": "pr443-0639324-invvolresid_lcrankwt-r41208445960-1"
+  },
+  "signal_bar": "2026-12-21",
+  "hold_day": false,
+  "equity": 103193.59,
+  "data_source": "alpaca:sip",
+  "targets": {
+    "AAPL": 0.006745062471878293,
+    "MSFT": 0.006745062471878293,
+    "NVDA": 0.0,
+    "AMZN": 0.0,
+    "GOOGL": 0.0,
+    "META": 0.0,
+    "AVGO": 0.0,
+    "JPM": 0.006745062471878293,
+    "V": 0.0,
+    "MA": 0.0,
+    "UNH": 0.0,
+    "LLY": 0.0,
+    "JNJ": 0.014741422449882023,
+    "MRK": 0.006992748691622285,
+    "XOM": 0.00753323455311945,
+    "CVX": 0.007988382392668544,
+    "PG": 0.009979447649577415,
+    "KO": 0.011744523450858432,
+    "PEP": 0.0,
+    "COST": 0.010157796436567886,
+    "WMT": 0.006745062471878293,
+    "HD": 0.0,
+    "BAC": 0.006745062471878293,
+    "ADBE": 0.006745062471878293,
+    "CSCO": 0.0
+  },
+  "prices": {
+    "AAPL": 341.985,
+    "MSFT": 457.555,
+    "NVDA": 134.79,
+    "AMZN": 272.4,
+    "GOOGL": 289.785,
+    "META": 731.83,
+    "AVGO": 388.375,
+    "JPM": 307.3,
+    "V": 438.23,
+    "MA": 669.56,
+    "UNH": 345.37,
+    "LLY": 1321.07,
+    "JNJ": 254.545,
+    "MRK": 136.56,
+    "XOM": 158.925,
+    "CVX": 208.355,
+    "PG": 174.28,
+    "KO": 93.275,
+    "PEP": 139.0,
+    "COST": 1047.37,
+    "WMT": 122.66,
+    "HD": 330.88,
+    "BAC": 46.48,
+    "ADBE": 205.56,
+    "CSCO": 129.9
+  }
+}
