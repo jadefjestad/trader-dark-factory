@@ -1,0 +1,72 @@
+{
+  "started_at": "2026-12-23T20:15:52+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 71,
+      "side": "sell"
+    },
+    {
+      "symbol": "JNJ",
+      "qty": 36,
+      "side": "buy"
+    },
+    {
+      "symbol": "MA",
+      "qty": 13,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612231500-CSCO-sell",
+      "id": "38a1217f-c7f3-49c1-8320-8d8af342b661",
+      "symbol": "CSCO",
+      "qty": 71,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612231500-JNJ-buy",
+      "id": "2d5567fc-b400-4c21-ad51-e102facf8ba4",
+      "symbol": "JNJ",
+      "qty": 36,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612231500-MA-buy",
+      "id": "1188dde4-7406-439d-9e80-cdbf70937f8e",
+      "symbol": "MA",
+      "qty": 13,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.047,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-23 15:00:00-05:00",
+  "hold_day": false,
+  "equity": 95556.57,
+  "targets": {
+    "V": 0.1,
+    "MA": 0.1,
+    "JNJ": 0.1,
+    "KO": 0.1,
+    "PEP": 0.1
+  },
+  "prices": {
+    "V": 440.55,
+    "MA": 673.16,
+    "JNJ": 255.655,
+    "KO": 93.53,
+    "PEP": 139.35,
+    "CSCO": 131.76
+  }
+}

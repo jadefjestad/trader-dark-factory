@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-23T20:45:49+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "JNJ",
+      "qty": 36,
+      "side": "sell"
+    },
+    {
+      "symbol": "KO",
+      "qty": 100,
+      "side": "sell"
+    },
+    {
+      "symbol": "MA",
+      "qty": 13,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "sell"
+    },
+    {
+      "symbol": "V",
+      "qty": 21,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612231545-JNJ-sell",
+      "id": "85369952-4353-4a52-8ba5-7372c5412ccd",
+      "symbol": "JNJ",
+      "qty": 36,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612231545-KO-sell",
+      "id": "836204aa-1e42-44f2-b821-504457062946",
+      "symbol": "KO",
+      "qty": 100,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612231545-MA-sell",
+      "id": "f2ac9dda-c93c-4563-88ac-b87c7d981275",
+      "symbol": "MA",
+      "qty": 13,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612231545-PEP-sell",
+      "id": "e9587b71-1db6-4d2e-8772-01cffb85600f",
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612231545-V-sell",
+      "id": "b8e63564-e5e2-47dc-958a-a1b453534444",
+      "symbol": "V",
+      "qty": 21,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0463,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 95624.07,
+  "targets": {},
+  "prices": {
+    "V": 440.81,
+    "MA": 673.94,
+    "JNJ": 256.07,
+    "KO": 93.69,
+    "PEP": 139.71
+  }
+}

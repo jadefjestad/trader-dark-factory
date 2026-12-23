@@ -1,0 +1,67 @@
+{
+  "started_at": "2026-12-23T19:45:53+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 3 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 71,
+      "side": "buy"
+    },
+    {
+      "symbol": "KO",
+      "qty": 100,
+      "side": "buy"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612231430-CSCO-buy",
+      "id": "5ec9aaea-10ec-49b8-b8ff-6e1a5032dc6d",
+      "symbol": "CSCO",
+      "qty": 71,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612231430-KO-buy",
+      "id": "38bfad66-bf94-4cc1-a456-41ac2ba3a2e4",
+      "symbol": "KO",
+      "qty": 100,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f7-202612231430-PEP-buy",
+      "id": "9b6967e2-0dbd-4b77-9a58-d0aa364b249b",
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0471,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "signal_bar": "2026-12-23 14:30:00-05:00",
+  "hold_day": false,
+  "equity": 95545.83,
+  "targets": {
+    "KO": 0.1,
+    "PEP": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "KO": 93.495,
+    "PEP": 139.44,
+    "CSCO": 131.53
+  }
+}

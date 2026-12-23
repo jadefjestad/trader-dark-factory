@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-23T20:45:47+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 71,
+      "side": "sell"
+    },
+    {
+      "symbol": "KO",
+      "qty": 101,
+      "side": "sell"
+    },
+    {
+      "symbol": "META",
+      "qty": 12,
+      "side": "sell"
+    },
+    {
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "sell"
+    },
+    {
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612231545-CSCO-sell",
+      "id": "56841f0d-5eff-468b-9fc6-439d87fafbe3",
+      "symbol": "CSCO",
+      "qty": 71,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612231545-KO-sell",
+      "id": "f2772ede-8443-46f2-9b40-d7a95414552f",
+      "symbol": "KO",
+      "qty": 101,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612231545-META-sell",
+      "id": "bb8930b4-2d5c-4284-82eb-7ff360ecd093",
+      "symbol": "META",
+      "qty": 12,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612231545-PEP-sell",
+      "id": "df85d6f8-bdb7-4e4a-b647-72cb7b1ee333",
+      "symbol": "PEP",
+      "qty": 67,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612231545-UNH-sell",
+      "id": "972eb6d3-1123-4878-928e-70411ffc5a87",
+      "symbol": "UNH",
+      "qty": 27,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0438,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96433.76,
+  "targets": {},
+  "prices": {
+    "META": 730.07,
+    "UNH": 346.235,
+    "KO": 93.69,
+    "PEP": 139.71,
+    "CSCO": 131.67
+  }
+}

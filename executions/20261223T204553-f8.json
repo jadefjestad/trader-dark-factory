@@ -1,0 +1,77 @@
+{
+  "started_at": "2026-12-23T20:45:51+00:00",
+  "fund": 8,
+  "fund_name": "\ud83d\udc3a Jon Dough",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 4 orders",
+  "orders": [
+    {
+      "symbol": "AVGO",
+      "qty": 23,
+      "side": "sell"
+    },
+    {
+      "symbol": "BAC",
+      "qty": 201,
+      "side": "sell"
+    },
+    {
+      "symbol": "JPM",
+      "qty": 30,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 67,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f8-202612231545-AVGO-sell",
+      "id": "7b917aa0-04d7-41b8-8fbb-61c1e61562cb",
+      "symbol": "AVGO",
+      "qty": 23,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612231545-BAC-sell",
+      "id": "a2b7b450-99c8-4578-a24c-79ad3e41436f",
+      "symbol": "BAC",
+      "qty": 201,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612231545-JPM-sell",
+      "id": "92d7deef-021b-4d44-8794-3adc12a7d8a1",
+      "symbol": "JPM",
+      "qty": 30,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f8-202612231545-NVDA-sell",
+      "id": "8b2f5730-ebea-425b-8007-d012e202b9c8",
+      "symbol": "NVDA",
+      "qty": 67,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.036,
+  "strategy": {
+    "name": "intraday_vwap_trend",
+    "ref": "strategies/candidates/intraday_vwap_trend.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_trend-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96506.07,
+  "targets": {},
+  "prices": {
+    "NVDA": 139.51,
+    "AVGO": 399.125,
+    "JPM": 309.405,
+    "BAC": 46.92
+  }
+}
