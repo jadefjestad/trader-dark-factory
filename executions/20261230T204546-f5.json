@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-30T20:45:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "sell"
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 23,
+      "side": "sell"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "symbol": "META",
+      "qty": 13,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 69,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612301545-ADBE-sell",
+      "id": "b222571e-035c-414b-afa2-0931d13f3db7",
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612301545-AVGO-sell",
+      "id": "f4f4e1b2-9dcd-4dca-9e9b-cad666b5ec0c",
+      "symbol": "AVGO",
+      "qty": 23,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612301545-GOOGL-sell",
+      "id": "6ce0e4be-9717-4ea3-9bb0-1b867de2e34a",
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612301545-META-sell",
+      "id": "2d5ec9b1-057a-4c0d-a7d2-ca53443a1d2e",
+      "symbol": "META",
+      "qty": 13,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f5-202612301545-NVDA-sell",
+      "id": "c9f7fce1-3ae1-4de5-8477-b07dca78cc63",
+      "symbol": "NVDA",
+      "qty": 69,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0447,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96115.31,
+  "targets": {},
+  "prices": {
+    "NVDA": 136.235,
+    "GOOGL": 281.5,
+    "META": 703.1,
+    "AVGO": 393.63,
+    "ADBE": 201.82
+  }
+}

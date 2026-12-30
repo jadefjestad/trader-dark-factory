@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-30T20:30:45+00:00",
+  "fund": 5,
+  "fund_name": "\ud83d\udd70\ufe0f Back to the Futures",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "buy"
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 23,
+      "side": "buy"
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "buy"
+    },
+    {
+      "symbol": "META",
+      "qty": 13,
+      "side": "buy"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 69,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f5-202612301515-ADBE-buy",
+      "id": "796b4ee2-607d-48ab-b36c-4ec6981fd8e4",
+      "symbol": "ADBE",
+      "qty": 46,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612301515-AVGO-buy",
+      "id": "9d71fd2b-f595-4a44-9af9-63d982af8a4c",
+      "symbol": "AVGO",
+      "qty": 23,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612301515-GOOGL-buy",
+      "id": "43a20626-ed5c-4662-aef2-6acad24f5b7e",
+      "symbol": "GOOGL",
+      "qty": 33,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612301515-META-buy",
+      "id": "153eaaeb-47ca-402e-9918-ef5e15dbca09",
+      "symbol": "META",
+      "qty": 13,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f5-202612301515-NVDA-buy",
+      "id": "266e0c5e-31d0-4368-b24f-05fa7d59ac96",
+      "symbol": "NVDA",
+      "qty": 69,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0451,
+  "strategy": {
+    "name": "intraday_vwap_reversion",
+    "ref": "strategies/candidates/intraday_vwap_reversion.py",
+    "experiment_id": "pr106-5e828d9-intraday_vwap_reversion-r37268473093-1"
+  },
+  "signal_bar": "2026-12-30 15:15:00-05:00",
+  "hold_day": false,
+  "equity": 96077.22,
+  "targets": {
+    "NVDA": 0.1,
+    "GOOGL": 0.1,
+    "META": 0.1,
+    "AVGO": 0.1,
+    "ADBE": 0.1
+  },
+  "prices": {
+    "NVDA": 136.2,
+    "GOOGL": 281.77,
+    "META": 702.485,
+    "AVGO": 393.11,
+    "ADBE": 201.35
+  }
+}

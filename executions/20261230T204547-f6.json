@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-30T20:45:46+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AMZN",
+      "qty": 34,
+      "side": "sell"
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 24,
+      "side": "sell"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "sell"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 69,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612301545-AMZN-sell",
+      "id": "e868f68b-ef0c-4dc1-b260-6a7004e3dcab",
+      "symbol": "AMZN",
+      "qty": 34,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612301545-AVGO-sell",
+      "id": "eb116a6c-78fd-4fdf-86f0-a72dd86930df",
+      "symbol": "AVGO",
+      "qty": 24,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612301545-CSCO-sell",
+      "id": "5be28dc9-bb59-4ec3-aadd-d921c0c5390e",
+      "symbol": "CSCO",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612301545-MSFT-sell",
+      "id": "c3295c1d-7615-4128-8e80-5a0345cd44ca",
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f6-202612301545-NVDA-sell",
+      "id": "41ec71d8-c3b8-425e-9c22-5279097fdc18",
+      "symbol": "NVDA",
+      "qty": 69,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.0433,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 96481.92,
+  "targets": {},
+  "prices": {
+    "MSFT": 461.24,
+    "NVDA": 136.235,
+    "AMZN": 271.305,
+    "AVGO": 393.63,
+    "CSCO": 137.09
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-12-30T20:30:50+00:00",
+  "fund": 6,
+  "fund_name": "\ud83e\uddd9 Wizard of Odds",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 5 orders",
+  "orders": [
+    {
+      "symbol": "AMZN",
+      "qty": 34,
+      "side": "buy"
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 24,
+      "side": "buy"
+    },
+    {
+      "symbol": "CSCO",
+      "qty": 68,
+      "side": "buy"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "buy"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 69,
+      "side": "buy"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f6-202612301515-AMZN-buy",
+      "id": "1f570231-046e-4bed-8f29-5e57c2a43261",
+      "symbol": "AMZN",
+      "qty": 34,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612301515-AVGO-buy",
+      "id": "3d9fa9d5-39a1-457a-b310-33e2c375409f",
+      "symbol": "AVGO",
+      "qty": 24,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612301515-CSCO-buy",
+      "id": "52388d03-8509-4a35-9a60-9a71f0a4dcc1",
+      "symbol": "CSCO",
+      "qty": 68,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612301515-MSFT-buy",
+      "id": "8380dc89-21d0-4f8b-bfb6-f9de7776c3d6",
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "buy"
+    },
+    {
+      "client_order_id": "tdf-f6-202612301515-NVDA-buy",
+      "id": "efdde167-dd89-4948-b340-1a2b6a46df70",
+      "symbol": "NVDA",
+      "qty": 69,
+      "side": "buy"
+    }
+  ],
+  "drawdown": 0.0438,
+  "strategy": {
+    "name": "intraday_hourly_reversal",
+    "ref": "strategies/candidates/intraday_hourly_reversal.py",
+    "experiment_id": "pr106-5e828d9-intraday_hourly_reversal-r37268473093-1"
+  },
+  "signal_bar": "2026-12-30 15:15:00-05:00",
+  "hold_day": true,
+  "equity": 96429.22,
+  "targets": {
+    "MSFT": 0.1,
+    "NVDA": 0.1,
+    "AMZN": 0.1,
+    "AVGO": 0.1,
+    "CSCO": 0.1
+  },
+  "prices": {
+    "MSFT": 459.93,
+    "NVDA": 136.2,
+    "AMZN": 271.375,
+    "AVGO": 393.11,
+    "CSCO": 136.97
+  }
+}

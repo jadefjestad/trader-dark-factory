@@ -1,0 +1,51 @@
+{
+  "started_at": "2026-12-30T20:45:47+00:00",
+  "fund": 7,
+  "fund_name": "\ud83d\udc8d Frodough Baggins",
+  "kind": "intraday",
+  "dry_run": false,
+  "status": "submitted 2 orders",
+  "orders": [
+    {
+      "symbol": "CSCO",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "sell"
+    }
+  ],
+  "submitted": [
+    {
+      "client_order_id": "tdf-f7-202612301545-CSCO-sell",
+      "id": "71650841-2652-4390-9954-e26ae2d68afb",
+      "symbol": "CSCO",
+      "qty": 68,
+      "side": "sell"
+    },
+    {
+      "client_order_id": "tdf-f7-202612301545-MSFT-sell",
+      "id": "6121c1e2-d8df-4517-9a33-dc2a0d99af9e",
+      "symbol": "MSFT",
+      "qty": 20,
+      "side": "sell"
+    }
+  ],
+  "drawdown": 0.046,
+  "strategy": {
+    "name": "intraday_rsi_pullback",
+    "ref": "strategies/candidates/intraday_rsi_pullback.py",
+    "experiment_id": "pr106-5e828d9-intraday_rsi_pullback-r37268473093-1"
+  },
+  "note": "flat: end of session",
+  "signal_bar": null,
+  "hold_day": false,
+  "equity": 95655.37,
+  "targets": {},
+  "prices": {
+    "MSFT": 461.24,
+    "CSCO": 137.09
+  }
+}
